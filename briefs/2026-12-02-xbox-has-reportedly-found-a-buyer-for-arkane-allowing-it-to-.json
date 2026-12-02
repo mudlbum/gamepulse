@@ -1,0 +1,220 @@
+{
+  "generated": "2026-12-02T17:56:43.769Z",
+  "workingTitle": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
+  "heat": 86.2,
+  "outletCount": 8,
+  "outlets": [
+    "PC Gamer",
+    "Pure Xbox",
+    "Eurogamer",
+    "Game Developer",
+    "IGN",
+    "Push Square",
+    "Rock Paper Shotgun",
+    "Destructoid"
+  ],
+  "newest": "2026-12-02T17:15:16.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "PC Gamer",
+        "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
+        "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
+        "date": "2026-12-02T17:15:16.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Report: Xbox Close To Finalising Deal Over Arkane Studios, Marvel's Blade Pushed To 2028",
+        "url": "https://www.purexbox.com/news/2026/12/report-xbox-close-to-finalising-deal-over-arkane-studios-marvels-blade-pushed-to-2028",
+        "date": "2026-12-02T13:00:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
+        "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade",
+        "date": "2026-12-02T11:35:00.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Game Developer",
+        "title": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
+        "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
+        "date": "2026-12-01T21:13:48.000Z",
+        "host": "www.gamedeveloper.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+        "url": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+        "date": "2026-12-01T18:54:09.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Arkane Lyon's Blade Game Could Release in 2028, Assuming French Studio Is Saved",
+        "url": "https://www.pushsquare.com/news/2026/12/arkane-lyons-blade-game-could-release-in-2028-assuming-french-studio-is-saved",
+        "date": "2026-12-01T18:00:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "the folks at arkane are doing a really really great job",
+      "value": "The folks at Arkane are doing a really, really great job.",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Just before the reset happened, Bethesda's Todd Howard tried to alleviate fears that the Xbox regime change would spell doom for the studio, saying \"The folks at Arkane are doing a really, really great job.\" A week later, Arkane was on the chopping block.",
+      "urls": [
+        "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "after freezing hiring for 19 months which artificially caused delays and additional cost microsoft now uses those same delays and additional costs as a reason to close down the studio",
+      "value": "After freezing hiring for 19 months, which artificially caused delays and additional cost, Microsoft now uses those same delays and additional costs as a reason to close down the studio.",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "If you've been wondering why we've heard so little about Blade's progress, this might be why: \"After freezing hiring for 19 months, which artificially caused delays and additional cost, Microsoft now uses those same delays and additional costs as a reason to close down the studio.\"\n\nIt's hard to imagine what big publisher would be a good fit for Arkane, though.",
+      "urls": [
+        "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com",
+      "value": "https:\\/\\/www.pcgamer.com\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "1 Razer Huntsman V3 HE Magnetic 8 KHz Tenkeyless review 2 Apple Studio Display XDR review 3 Warhammer 40,000: Dawn of War 4 review 4 Queen's Domain Review 5 World of Warcraft: Forever review US edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/\"},{\"locale\":\"GB\",\"translatedText\":\"Looks like you're in the UK!",
+      "urls": [
+        "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "could still fall through before it s fully signed",
+      "value": "could still fall through before it’s fully signed",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "This is according to The Verge, which says Microsoft and Xbox are \"close to finalising\" a deal, although it \"could still fall through before it’s fully signed\".",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/report-xbox-close-to-finalising-deal-over-arkane-studios-marvels-blade-pushed-to-2028"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:400000000",
+      "value": "$400 million",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "@Fiendish-Beaver At the same time, Microsoft can’t say that they’ve spent $400 million (or whatever it is) on the game and get nothing in return.",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/report-xbox-close-to-finalising-deal-over-arkane-studios-marvels-blade-pushed-to-2028"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "depending on how big the game s filesize ends up being and if the xbox fold weren t moving the studio in question a",
+      "value": "depending on how big the game's filesize ends up being (and if the Xbox fold weren't moving the studio in question, a",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Given what the target date now is, if there's a disc at all, it'll be an Xbox one, possibly a \"game-key disc\" depending on how big the game's filesize ends up being (and if the Xbox fold weren't moving the studio in question, a \"game-key disc\" would likely have been a guarantee if the game's entire filesize didn't fit a single 50 GB Blu-ray disc).",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/arkane-lyons-blade-game-could-release-in-2028-assuming-french-studio-is-saved"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:2500000:copies",
+      "value": "2.5 million copies",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "If a popular superhero like Wolverine \"only\" sold 2.5 million copies then imagine the sales numbers for Blade who's a lot less popular than Wolverine.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/arkane-lyons-blade-game-could-release-in-2028-assuming-french-studio-is-saved"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:30",
+      "value": "$30.",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Yet when games come out that are not using every graphic option available people moan because it looks like a PS4 game so it should only be worth $30.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/arkane-lyons-blade-game-could-release-in-2028-assuming-french-studio-is-saved"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 10,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

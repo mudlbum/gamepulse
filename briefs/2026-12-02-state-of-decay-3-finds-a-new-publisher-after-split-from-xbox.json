@@ -1,0 +1,204 @@
+{
+  "generated": "2026-12-02T17:56:43.353Z",
+  "workingTitle": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+  "heat": 99.8,
+  "outletCount": 9,
+  "outlets": [
+    "Eurogamer",
+    "GameSpot",
+    "Destructoid",
+    "Polygon",
+    "Kotaku",
+    "PC Gamer",
+    "Push Square",
+    "Pure Xbox",
+    "IGN"
+  ],
+  "newest": "2026-12-02T17:52:30.000Z",
+  "readableCount": 5,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Eurogamer",
+        "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+        "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
+        "date": "2026-12-02T17:52:30.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Destructoid",
+        "title": "Newly-indie State of Decay 3 opts for early access as the beginning of 2027 is quickly getting packed with big titles",
+        "url": "https://www.destructoid.com/state-of-decay-3-early-access-2027-is-quickly-getting-packed/",
+        "date": "2026-12-02T17:35:58.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "State of Decay 3 Officially Saved After Being Cut From Xbox",
+        "url": "https://www.polygon.com/state-of-decay-3-new-publisher-early-access-release-date-announced/",
+        "date": "2026-12-02T17:35:54.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "State Of Decay 3 Finally Has An Early Access Release Date Six Years After Being Announced, But Not On Xbox",
+        "url": "https://kotaku.com/state-of-decay-3-finally-has-an-early-access-release-date-six-years-after-being-announced-but-not-on-xbox-2001002654",
+        "date": "2026-12-02T16:45:18.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
+        "url": "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/",
+        "date": "2026-12-02T15:55:56.000Z",
+        "host": "www.pcgamer.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "State of Decay 3 – Early Access Release Date Reveal Trailer",
+        "url": "https://www.gamespot.com/videos/state-of-decay-3-early-access-release-date-reveal-trailer/",
+        "date": "2026-12-02T17:41:46.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2027-03-02",
+      "value": "March 2, 2027",
+      "outlets": [
+        "Destructoid",
+        "Polygon",
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 3,
+      "context": "It’ll be one to keep an eye on when it launches in early access on March 2, 2027.",
+      "urls": [
+        "https://www.destructoid.com/state-of-decay-3-early-access-2027-is-quickly-getting-packed/",
+        "https://www.polygon.com/state-of-decay-3-new-publisher-early-access-release-date-announced/",
+        "https://kotaku.com/state-of-decay-3-finally-has-an-early-access-release-date-six-years-after-being-announced-but-not-on-xbox-2001002654"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "the game was in a word document",
+      "value": "there really wasn't a game or a game team when working on that trailer, it was so early … The game was in a Word document",
+      "outlets": [
+        "Polygon",
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "Earlier this year, Undead Labs head Philip Holt 'fessed up that \"there really wasn't a game or a game team when working on that trailer, it was so early … The game was in a Word document\".",
+      "urls": [
+        "https://www.polygon.com/state-of-decay-3-new-publisher-early-access-release-date-announced/",
+        "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "these are people that have been in our shoes before and they really get what we do",
+      "value": "These are people that have been in our shoes before and they really get what we do,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"These are people that have been in our shoes before and they really get what we do,\" studio head Philip Holt said in a chat with IGN.",
+      "urls": [
+        "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "in their long form publishing agreement",
+      "value": "in their long form publishing agreement:",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "He also mentioned a \"provision\" in their long form publishing agreement: \"Should we find ourselves in disagreement, the principles of both firms get together and sort of work it out and before we resort to legal remedy.",
+      "urls": [
+        "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "lovable jank stops being lovable once you put a lsquo 3 on the title certainly",
+      "value": "'lovable jank' stops being lovable once you put a &lsquo;'3' on the title, certainly,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"'lovable jank' stops being lovable once you put a &lsquo;'3' on the title, certainly,\" executive producer Patrick Hooley said.",
+      "urls": [
+        "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "entered terms to join new ownership",
+      "value": "entered terms to join new ownership",
+      "outlets": [
+        "Polygon"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "At the time of the announcement, it was revealed that the State of Decay developer had \"entered terms to join new ownership\" with funding to complete the third entry in the series.",
+      "urls": [
+        "https://www.polygon.com/state-of-decay-3-new-publisher-early-access-release-date-announced/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date/"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 8,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "6 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

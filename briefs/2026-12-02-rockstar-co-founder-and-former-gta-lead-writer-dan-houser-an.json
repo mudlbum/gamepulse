@@ -1,0 +1,427 @@
+{
+  "generated": "2026-12-02T17:56:44.299Z",
+  "workingTitle": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
+  "heat": 55.3,
+  "outletCount": 5,
+  "outlets": [
+    "Eurogamer",
+    "Kotaku",
+    "PCGamesN",
+    "IGN",
+    "Push Square"
+  ],
+  "newest": "2026-12-02T17:32:20.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [
+    "Red Dead Redemption 2"
+  ],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Eurogamer",
+        "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
+        "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+        "date": "2026-12-02T17:32:20.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "GTA 5 And Red Dead Redemption 2 Writer Dan Houser Says His New Comedy Open-World Game Is Headed For A 2027 Reveal",
+        "url": "https://kotaku.com/gta-5-and-red-dead-redemption-2-writer-dan-houser-says-his-new-comedy-open-world-game-is-headed-for-a-2027-reveal-2001002650",
+        "date": "2026-12-02T17:00:08.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "PCGamesN",
+        "title": "Ex GTA writer Dan Houser promises \"plenty of unusual and unhinged weirdos\" in his new open-world action-adventure game",
+        "url": "https://www.pcgamesn.com/grand-theft-auto-v/dan-houser-absurdaverse-game-smilegate",
+        "date": "2026-12-02T16:32:07.000Z",
+        "host": "www.pcgamesn.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
+        "url": "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
+        "date": "2026-12-02T14:00:00.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Level-5 Announces Another Professor Layton Game Before PS5's New World of Steam Is Even Out",
+        "url": "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out",
+        "date": "2026-12-01T12:30:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "PCGamesN",
+        "title": "GTA 6's PC absence sends Red Dead Redemption 2 Steam numbers soaring",
+        "url": "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc",
+        "date": "2026-11-30T16:05:14.000Z",
+        "host": "www.pcgamesn.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "quote",
+      "key": "we re building up with our team in marin and i was with them yesterday and it s looking really fun",
+      "value": "We're building up with our team in Marin, and I was with them yesterday and it's looking really fun,",
+      "outlets": [
+        "Eurogamer",
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "\"We're building up with our team in Marin, and I was with them yesterday and it's looking really fun,\" Houser added in a videoed interview clip.",
+      "urls": [
+        "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+        "https://www.pcgamesn.com/grand-theft-auto-v/dan-houser-absurdaverse-game-smilegate"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:60",
+      "value": "$59.99",
+      "outlets": [
+        "Push Square",
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "The standard edition is 75% off, down from $59.99 to $14.99, while the Ultimate Edition is 80% off, costing $19.99 instead of $99.99.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out",
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:15",
+      "value": "$14.99,",
+      "outlets": [
+        "Push Square",
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "The standard edition is 75% off, down from $59.99 to $14.99, while the Ultimate Edition is 80% off, costing $19.99 instead of $99.99.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out",
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "a": {
+        "value": "$59.99",
+        "outlets": [
+          "Push Square",
+          "PCGamesN"
+        ],
+        "url": "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      },
+      "b": {
+        "value": "$14.99,",
+        "outlets": [
+          "Push Square",
+          "PCGamesN"
+        ],
+        "url": "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      },
+      "sharedContext": "The standard edition is 75% off, down from $59.99 to $14.99, while the Ultimate Edition is 80% off, costing $19.99 instead of $99.99.",
+      "instruction": "Sources disagree. Verify against the primary source, or state the discrepancy in the article. Do NOT silently pick one."
+    }
+  ],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "unusual and unhinged weirdos and some very different kinds of heroes",
+      "value": "unusual and unhinged weirdos and some very different kinds of heroes",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "This new game - which has no name - is an open-world action-adventure set in Absurd's original, satirical Absurdaverse world, which is populated by \"misfits\", \"unusual and unhinged weirdos and some very different kinds of heroes\", Houser said in a press release.",
+      "urls": [
+        "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "the a better paradise project is currently progressing well under close collaboration between the two companies",
+      "value": "The A Better Paradise project is currently progressing well under close collaboration between the two companies,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"The A Better Paradise project is currently progressing well under close collaboration between the two companies,\" a press release said.",
+      "urls": [
+        "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "an ensemble of eclectic and unhinged characters",
+      "value": "an ensemble of eclectic and unhinged characters,",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Promising \"an ensemble of eclectic and unhinged characters,\" the developer now confirms that the game will be published by Korean studio Smilegate, expanding on the pair's existing deal for a separate sci-fi open-world game.",
+      "urls": [
+        "https://www.pcgamesn.com/grand-theft-auto-v/dan-houser-absurdaverse-game-smilegate"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "interconnected comedy satire universe",
+      "value": "interconnected comedy-satire universe",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Now, that partnership has been expanded, with Smilegate also agreeing to publish a second open-world outing, this time taking place in Absurd Ventures' Absurdaverse, an \"interconnected comedy-satire universe\" that combines animation and videogames.",
+      "urls": [
+        "https://www.pcgamesn.com/grand-theft-auto-v/dan-houser-absurdaverse-game-smilegate"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "it has been very exciting to watch this game taking shape as we have worked on it over the last couple of years",
+      "value": "It has been very exciting to watch this game taking shape as we have worked on it over the last couple of years,",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"It has been very exciting to watch this game taking shape as we have worked on it over the last couple of years,\" Absurd Ventures Head of Games Greg Borrud adds.",
+      "urls": [
+        "https://www.pcgamesn.com/grand-theft-auto-v/dan-houser-absurdaverse-game-smilegate"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "dan lazlow and michael are unleashing their brand of storytelling to build a completely new world for people to play in and explore and it s been amazing to see the way that our very talented marin team is bringing it all to life",
+      "value": "Dan, Lazlow, and Michael are unleashing their brand of storytelling to build a completely new world for people to play in and explore - and it's been amazing to see the way that our very talented Marin team is bringing it all to life.",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Dan, Lazlow, and Michael are unleashing their brand of storytelling to build a completely new world for people to play in and explore - and it's been amazing to see the way that our very talented Marin team is bringing it all to life.\" He concludes, \"I think fans of story-driven open-world games are in for a treat.\" Expect more concrete details to arrive in 2027.",
+      "urls": [
+        "https://www.pcgamesn.com/grand-theft-auto-v/dan-houser-absurdaverse-game-smilegate"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "given that i spend a large amount of time trying to make open world games and the rest of my conscious time trying to figure out innovative ways to market them i don t need to see what other people are",
+      "value": "Given that I spend a large amount of time trying to make open-world games, and the rest of my conscious time trying to figure out innovative ways to market them, I don’t need to see what other people are ,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Given that I spend a large amount of time trying to make open-world games, and the rest of my conscious time trying to figure out innovative ways to market them, I don’t need to see what other people are ,\" he told Variety.",
+      "urls": [
+        "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "it s not my job within any company that i ve ever worked at thankfully to be the person that understands what everyone else is doing",
+      "value": "It’s not my job within any company that I’ve ever worked at, thankfully, to be the person that understands what everyone else is doing,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I’m always trying to think about new ways of doing it, not sit there in some kind of comparison of what I would have done differently.\"\n\n\"It’s not my job within any company that I’ve ever worked at, thankfully, to be the person that understands what everyone else is doing,\" Houser continued.",
+      "urls": [
+        "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "the puzzles in the game will incorporate japanese culture and the japan setting will have an",
+      "value": "The puzzles in the game will incorporate Japanese culture, and the Japan setting will have an",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "for the first time in the series, Professor Layton will set off on an adventure in Japan.\"\n\nThe puzzles in the game will incorporate Japanese culture, and the Japan setting will have an \"otherworldly\" twist to it.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:65",
+      "value": "$65",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "That $65 pricetag killed my desire to get the upcoming one.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:70",
+      "value": "$70,",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Sure, GTA was $80 and first party games are $70, but there’s far more dynamism with launch prices than there was 10 years ago or 20 years ago, especially when compared with how the industry has responded to inflation.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:50",
+      "value": "$50",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "$50 games have been a trend as of late.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:80",
+      "value": "$80",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Sure, GTA was $80 and first party games are $70, but there’s far more dynamism with launch prices than there was 10 years ago or 20 years ago, especially when compared with how the industry has responded to inflation.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:105000:concurrent",
+      "value": "105,033 concurrent",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "According to SteamDB, Red Dead Redemption 2 reached 105,033 concurrent players on Sunday, November 29, beating its previous record of 99,993, set on February 2, 2025.",
+      "urls": [
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2025-02-02",
+      "value": "February 2, 2025",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "According to SteamDB, Red Dead Redemption 2 reached 105,033 concurrent players on Sunday, November 29, beating its previous record of 99,993, set on February 2, 2025.",
+      "urls": [
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:50000:players",
+      "value": "50,000 players",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Activity remains strong, too, with more than 50,000 players online on November 30 at the time of writing.",
+      "urls": [
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:20",
+      "value": "$19.99",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The standard edition is 75% off, down from $59.99 to $14.99, while the Ultimate Edition is 80% off, costing $19.99 instead of $99.99.",
+      "urls": [
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:100",
+      "value": "$99.99.",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The standard edition is 75% off, down from $59.99 to $14.99, while the Ultimate Edition is 80% off, costing $19.99 instead of $99.99.",
+      "urls": [
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:60000:concurrent",
+      "value": "60,000 concurrent",
+      "outlets": [
+        "PCGamesN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Red Dead Redemption 2 had generally been attracting between 40,000 and 60,000 concurrent players in recent months, before activity began climbing towards the end of November.",
+      "urls": [
+        "https://www.pcgamesn.com/red-dead-redemption-2/gta-6-pc"
+      ]
+    }
+  ],
+  "factCount": 3,
+  "evidenceCount": 22,
+  "ourData": [
+    {
+      "game": "Red Dead Redemption 2",
+      "concurrent": 68924,
+      "rank": 14,
+      "change24h": -17.4,
+      "note": "From our own leaderboard — original data, safe to cite as ours."
+    }
+  ],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "1 numeric conflict(s) detected. Each must be resolved against the primary source or explicitly reported as a discrepancy. Never average them, never pick silently.",
+    "19 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

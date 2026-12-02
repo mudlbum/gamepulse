@@ -1,0 +1,177 @@
+{
+  "generated": "2026-12-02T17:56:44.127Z",
+  "workingTitle": "Round Up: The Reviews Are In For Rayman Legends Retold",
+  "heat": 69.4,
+  "outletCount": 7,
+  "outlets": [
+    "Nintendo Life",
+    "IGN",
+    "Pure Xbox",
+    "Eurogamer",
+    "PCGamesN",
+    "Push Square",
+    "Destructoid"
+  ],
+  "newest": "2026-12-02T13:30:00.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Nintendo Life",
+        "title": "Round Up: The Reviews Are In For Rayman Legends Retold",
+        "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold",
+        "date": "2026-12-02T13:30:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Rayman Legends Retold Review",
+        "url": "https://www.ign.com/articles/rayman-legends-retold-review",
+        "date": "2026-12-02T12:05:00.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "The First Reviews Have Dropped For Rayman Legends Retold, Launches On Xbox This Thursday",
+        "url": "https://www.purexbox.com/news/2026/12/the-first-reviews-have-dropped-for-rayman-legends-retold-launches-on-xbox-this-thursday",
+        "date": "2026-12-02T12:00:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Rayman Legends Retold review",
+        "url": "https://www.eurogamer.net/rayman-legends-retold-review",
+        "date": "2026-12-02T11:00:30.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "PCGamesN",
+        "title": "Rayman Legends Retold review - A modernized platforming masterpiece",
+        "url": "https://www.pcgamesn.com/rayman-legends/retold-review",
+        "date": "2026-12-02T11:00:12.000Z",
+        "host": "www.pcgamesn.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Review: Rayman Legends Retold (PS5) - The Hero with No Limbs Still Has Legs",
+        "url": "https://www.pushsquare.com/reviews/ps5/rayman-legends-retold",
+        "date": "2026-12-02T11:00:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "the new levels are just as good as the existing ones with the narrative and hub worlds contributing to a much more complete package",
+      "value": "The new levels are just as good as the existing ones, with the narrative and hub worlds contributing to a much more complete package",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Here at Nintendo Life, we had a great time with Ray's latest, stating, \"The new levels are just as good as the existing ones, with the narrative and hub worlds contributing to a much more complete package\" in our 9/10 review.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:1.9.0",
+      "value": "Version 1.9.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Mario Kart World Has Been Updated To Version 1.9.0, Here Are The Full Patch Notes\n\nZelda: Ocarina Of Time Walkthrough (Switch 2 Remake): Guide To The Main Quest, Side Quests & Collectables\n\nThe Legend Of Zelda: Ocarina Of Time Switch 2 Updated (Version 1.1.2), Here Are The Patch Notes\n\nNintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:1.1.2",
+      "value": "Version 1.1.2",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Mario Kart World Has Been Updated To Version 1.9.0, Here Are The Full Patch Notes\n\nZelda: Ocarina Of Time Walkthrough (Switch 2 Remake): Guide To The Main Quest, Side Quests & Collectables\n\nThe Legend Of Zelda: Ocarina Of Time Switch 2 Updated (Version 1.1.2), Here Are The Patch Notes\n\nNintendo Reveals New Kirby-Themed Joy-Con Controllers For Switch 2",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-rayman-legends-retold"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:40",
+      "value": "$39.99,",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The game is retailing at £34.99 / $39.99, and it's also being added to Ubisoft+ Premium if you fancy subscribing to that service.",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/the-first-reviews-have-dropped-for-rayman-legends-retold-launches-on-xbox-this-thursday"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "there s no artistic or aesthetic reason for this movie to exist",
+      "value": "there's no artistic or aesthetic reason for this movie to exist",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "My favourite review of the film stated, scathingly and simply, \"there's no artistic or aesthetic reason for this movie to exist\".",
+      "urls": [
+        "https://www.eurogamer.net/rayman-legends-retold-review"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "it s still running as it was the first time you know but re rendered more beautifully",
+      "value": "It's still running as it was the first time, you know, but re-rendered more beautifully!",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"It's still running as it was the first time, you know, but re-rendered more beautifully!\"\n\nExcept I don't think that's quite true… the original art in Legends was 2D, and that meant there were very clearly-defined lines and margins you could parse as a player.",
+      "urls": [
+        "https://www.eurogamer.net/rayman-legends-retold-review"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "why does rayman legends of all things need a remake",
+      "value": "WHY DOES RAYMAN LEGENDS OF ALL THINGS NEED A REMAKE",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"WHY DOES RAYMAN LEGENDS OF ALL THINGS NEED A REMAKE\"\n\nBut I'm actually impressed with how new this version of the game looks.",
+      "urls": [
+        "https://www.pushsquare.com/reviews/ps5/rayman-legends-retold"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

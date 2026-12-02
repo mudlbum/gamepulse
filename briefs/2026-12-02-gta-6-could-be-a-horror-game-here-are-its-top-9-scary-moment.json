@@ -1,0 +1,123 @@
+{
+  "generated": "2026-12-02T17:56:43.062Z",
+  "workingTitle": "GTA 6 could be a horror game: here are its top 9 scary moments",
+  "heat": 99.9,
+  "outletCount": 8,
+  "outlets": [
+    "Destructoid",
+    "GameSpot",
+    "IGN",
+    "Kotaku",
+    "Rock Paper Shotgun",
+    "Eurogamer",
+    "Pure Xbox",
+    "Push Square"
+  ],
+  "newest": "2026-12-02T17:53:12.000Z",
+  "readableCount": 4,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Destructoid",
+        "title": "GTA 6 could be a horror game: here are its top 9 scary moments",
+        "url": "https://www.destructoid.com/gta-6-could-be-a-horror-game-here-are-its-top-9-scary-moments/",
+        "date": "2026-12-02T17:53:12.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs to Get Them",
+        "url": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+        "date": "2026-12-02T08:00:00.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Destructoid",
+        "title": "Rockstar fixed GTA 6’s first person glitch yesterday, but players have already figured out a new method",
+        "url": "https://www.destructoid.com/rockstar-fixed-gta-6-first-person-glitch-players-already-new-method/",
+        "date": "2026-12-01T22:17:24.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+        "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+        "date": "2026-12-01T21:50:20.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "All Peewees Billboard Locations In GTA 6",
+        "url": "https://www.gamespot.com/articles/all-peewees-billboard-locations-in-gta-6/",
+        "date": "2026-12-02T09:26:15.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "You Can Get Bonnie And Clyde’s Weapons And Car In GTA 6",
+        "url": "https://www.gamespot.com/articles/gta-6-bonnie-clyde-martha-lyle/",
+        "date": "2026-12-02T09:17:48.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "that poor fella is about to get decked endlessly for this tweet",
+      "value": "That poor fella is about to get decked endlessly for this tweet,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"That poor fella is about to get decked endlessly for this tweet,\" said @AbeStopPlayin.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "bouta put this guy in a coffin for his fit",
+      "value": "Bouta put this guy in a coffin for his fit,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Bouta put this guy in a coffin for his fit,\" added @OKiZEMEdoki.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:3790000000",
+      "value": "$3.79 billion",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It was time and effort well spent, as the game has officially become the single largest entertainment launch in history, raking in over $3.79 billion in its first day, alone.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 3,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
