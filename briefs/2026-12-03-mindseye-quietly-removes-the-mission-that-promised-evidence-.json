@@ -1,0 +1,332 @@
+{
+  "generated": "2026-12-03T21:54:35.550Z",
+  "workingTitle": "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it",
+  "heat": 54.2,
+  "outletCount": 5,
+  "outlets": [
+    "PC Gamer",
+    "Rock Paper Shotgun",
+    "Eurogamer",
+    "Push Square",
+    "Game Developer"
+  ],
+  "newest": "2026-12-03T21:24:18.000Z",
+  "readableCount": 5,
+  "sourceCount": 5,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "PC Gamer",
+        "title": "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it",
+        "url": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/",
+        "date": "2026-12-03T21:24:18.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "MindsEye mission about the game's alleged saboteurs quietly disappears, as legal battle rages between Build a Rocket Boy and YouTuber over those sabotage claims",
+        "url": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims",
+        "date": "2026-12-03T15:31:20.000Z",
+        "host": "www.rockpapershotgun.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Amid ongoing legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
+        "url": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
+        "date": "2026-12-03T14:13:20.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "MindsEye Madness Continues as Controversial Mission Is Silently Removed from the Game",
+        "url": "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game",
+        "date": "2026-12-03T13:45:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Game Developer",
+        "title": "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage",
+        "url": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
+        "date": "2026-12-02T17:07:00.000Z",
+        "host": "www.gamedeveloper.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "quote",
+      "key": "share some of the evidence of the sabotage",
+      "value": "share some of the evidence of the sabotage",
+      "outlets": [
+        "PC Gamer",
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "Build a Rocket Boy said when the Blacklisted mission was announced in April that it would \"share some of the evidence of the sabotage\" that it claimed had been perpetrated against MindsEye.",
+      "urls": [
+        "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/",
+        "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "a coordinated campaign of negative online reviews and commentary",
+      "value": "a coordinated campaign of negative online reviews and commentary",
+      "outlets": [
+        "Eurogamer",
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "The company's directors instigated litigation after \"a coordinated campaign of negative online reviews and commentary\" adversely affected the game's commercial prospects.",
+      "urls": [
+        "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:200000000",
+      "value": "$200 million",
+      "outlets": [
+        "Push Square",
+        "Game Developer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "And in one of his latest videos, he claims that the aforementioned developer intends to sue him for £150 million (roughly $200 million).",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game",
+        "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com",
+      "value": "https:\\/\\/www.pcgamer.com\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "1 Thief: The Dark Project Remastered review 2 SteelSeries Sensei Pro review 3 Razer Huntsman V3 HE Magnetic 8 KHz Tenkeyless review 4 Apple Studio Display XDR review 5 Warhammer 40,000: Dawn of War 4 review US edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/\"},{\"locale\":\"GB\",\"translatedText\":\"Looks like you're in the UK!",
+      "urls": [
+        "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "mindseye had faced a co ordinated campaign of sabotage by a third party at launch but that the studio would be using the blacklisted mission",
+      "value": "MindsEye had faced a co-ordinated campaign of sabotage by a third party at launch, but that the studio would be using the Blacklisted mission",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "BARB CEO Mark Gerhard told GamesBeat in April that not only were execs at the studio sure they had \"very strong evidence\" MindsEye had faced a co-ordinated campaign of sabotage by a third party at launch, but that the studio would be using the Blacklisted mission \"to share some of the evidence of the sabotage with the community\".",
+      "urls": [
+        "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "essentially this whole blacklisted dlc was about me and my private information including some things referencing my personal details",
+      "value": "Essentially this whole blacklisted DLC was about me and my private information, including some things referencing my personal details,",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Essentially this whole blacklisted DLC was about me and my private information, including some things referencing my personal details,\" Cyber Boi claimed in the video.",
+      "urls": [
+        "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "subsequently received information which they considered suggested the involvement of a number of third parties in organising and funding such activity and commenced litigation against some of those parties",
+      "value": "subsequently received information which they considered suggested the involvement of a number of third parties in organising and funding such activity and commenced litigation against some of those parties",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The docs added that those directors had \"subsequently received information which they considered suggested the involvement of a number of third parties in organising and funding such activity and commenced litigation against some of those parties\", with joint administrators considering this litigation \"potentially to be the largest asset of the Administration\".",
+      "urls": [
+        "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "a ridiculous story inconsistent writing poorly designed mission scenarios and utterly atrocious combat",
+      "value": "a ridiculous story, inconsistent writing, poorly designed mission scenarios, and utterly atrocious combat",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Eurogamer's MindsEye review awarded a rare one-out-of-five stars, saying early promise was undone by \"a ridiculous story, inconsistent writing, poorly designed mission scenarios, and utterly atrocious combat\".",
+      "urls": [
+        "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "use litigation to recoup its debts",
+      "value": "use litigation to recoup its debts",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "As Games Industry points out, Build A Rocket Boy's plan is to \"use litigation to recoup its debts\".",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "hundreds of thousands of pounds",
+      "value": "hundreds of thousands of pounds",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Up until now, CyberBoi claims that his legal costs are reaching figures of \"hundreds of thousands of pounds\", as court hearings continue.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:50000000",
+      "value": "$50 m",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Even if they won, enjoy collecting $50 monthly installments for the next 500 years, lol.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:1000000",
+      "value": "$1 million",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I doubt that guy even has $1 million to his name.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "cyberboi says that solicitors acting on behalf of the studio visited his home in the summer before copying data from all of his electronics over the course of two days",
+      "value": "CyberBoi says that solicitors acting on behalf of the studio visited his home in the summer, before copying data from all of his electronics over the course of two days.",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "From the article: \"CyberBoi says that solicitors acting on behalf of the studio visited his home in the summer, before copying data from all of his electronics over the course of two days.\"\n\nIn the words of Brok (GOWR): \"This aint right.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "everybody s fault but mine",
+      "value": "everybody's fault but mine",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Unless there is something damning that hasn't been made public yet this currently looks like a developer playing \"everybody's fault but mine\" for a botched delivery.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "turning this country into 1984",
+      "value": "turning this country into 1984",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "And, no, I don't think asking people to prove their age to access social media or adult content is the equivalent of \"turning this country into 1984\".",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mindseye-madness-continues-as-controversial-mission-is-silently-removed-from-the-game"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:12",
+      "value": "Update 12",
+      "outlets": [
+        "Game Developer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The Steam user rating for MindsEye is currently sitting at Mixed, which Gerhard alleged earlier this year was the result of a campaign by an unnamed \"big American company.\"\n\nUpdate 12/3: Eurogamer has reported that the MindsEye DLC, Blacklisted, has been removed without an announcement from the game.",
+      "urls": [
+        "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage"
+      ]
+    }
+  ],
+  "factCount": 3,
+  "evidenceCount": 18,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "15 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

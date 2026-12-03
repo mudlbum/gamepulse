@@ -1,0 +1,149 @@
+{
+  "generated": "2026-12-03T21:54:33.889Z",
+  "workingTitle": "Everyone’s Comparing Marvel’s Iron Man To BioWare’s Anthem",
+  "heat": 63.5,
+  "outletCount": 6,
+  "outlets": [
+    "Kotaku",
+    "GameSpot",
+    "Push Square",
+    "Pure Xbox",
+    "IGN",
+    "Eurogamer"
+  ],
+  "newest": "2026-12-03T19:00:35.000Z",
+  "readableCount": 4,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Kotaku",
+        "title": "Everyone’s Comparing Marvel’s Iron Man To BioWare’s Anthem",
+        "url": "https://kotaku.com/motive-iron-man-reveal-trailer-anthem-flying-bioware-2001003366",
+        "date": "2026-12-03T19:00:35.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Debut Marvel's Iron Man Trailer Sets a 2027 Release Window",
+        "url": "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window",
+        "date": "2026-12-03T16:45:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Marvel's Iron Man Releases On Xbox In 2027, And Here's The First Trailer",
+        "url": "https://www.purexbox.com/news/2026/12/marvels-iron-man-releases-on-xbox-in-2027-and-heres-the-first-trailer",
+        "date": "2026-12-03T16:03:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More",
+        "url": "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
+        "date": "2026-12-03T16:01:44.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "Marvel’s Iron Man Trailer Breakdown: Every Suit, Villain, And Gameplay Detail",
+        "url": "https://www.gamespot.com/articles/marvels-iron-man-trailer-breakdown-every-suit-villain-and-gameplay-detail/",
+        "date": "2026-12-03T17:34:06.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "Marvel’s Iron Man | Official Gameplay Reveal Trailer",
+        "url": "https://www.gamespot.com/videos/marvels-iron-man-official-gameplay-reveal-trailer/",
+        "date": "2026-12-03T16:20:30.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "date",
+      "key": "d:2026-12-03",
+      "value": "December 3, 2026",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Moxism was always the right way (@fanzine.bsky.social) 2026-12-03T16:29:49.468Z\n\n— -BigPapaLemon- { Vtuber } 🍋🎩 (@BigPapaLemonTTV) December 3, 2026\n\nWe’ll see just how much it actually resembles Anthem next year, as Motive is planning to hold a gameplay showcase on January 20.",
+      "urls": [
+        "https://kotaku.com/motive-iron-man-reveal-trailer-anthem-flying-bioware-2001003366"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "single player action adventure game",
+      "value": "single player action adventure game",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "This is a \"single player action adventure game\" that tells a completely new story in the Iron Man universe.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "an in depth look at the game s ground breaking four quadrant combat high octane thrill of repulsor powered flight range of customization options and much more",
+      "value": "an in-depth look at the game’s ground-breaking four-quadrant combat, high-octane thrill of repulsor-powered flight, range of customization options and much more",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "There, it'll share \"an in-depth look at the game’s ground-breaking four-quadrant combat, high-octane thrill of repulsor-powered flight, range of customization options and much more\".",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:1",
+      "value": "$1",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "@Can-You-Believe-Sith Pay real gold to plate your suit in gold, $1 per square inch.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2026-12-02",
+      "value": "December 2, 2026",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "On December 2, 2026, EA dropped a teaser for the game’s first official trailer, alongside a cheeky caption referencing the leaked footage that made its way online over the summer: “Alright, let’s do this.",
+      "urls": [
+        "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 5,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

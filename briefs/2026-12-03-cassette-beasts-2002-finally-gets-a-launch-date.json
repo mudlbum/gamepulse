@@ -1,0 +1,324 @@
+{
+  "generated": "2026-12-03T21:54:33.599Z",
+  "workingTitle": "Cassette Beasts 2002 finally gets a launch date",
+  "heat": 76,
+  "outletCount": 7,
+  "outlets": [
+    "PC Gamer",
+    "Rock Paper Shotgun",
+    "Xbox Wire",
+    "Game Developer",
+    "Eurogamer",
+    "Push Square",
+    "Pure Xbox"
+  ],
+  "newest": "2026-12-03T21:29:31.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Xbox Wire",
+        "title": "State of Decay 3 is Coming to XBOX PC Game Preview on March 2, 2027",
+        "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
+        "date": "2026-12-02T20:00:00.000Z",
+        "host": "news.xbox.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "PC Gamer",
+        "title": "Cassette Beasts 2002 finally gets a launch date",
+        "url": "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/",
+        "date": "2026-12-03T21:29:31.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date",
+        "url": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
+        "date": "2026-12-03T12:30:00.000Z",
+        "host": "www.rockpapershotgun.com"
+      },
+      {
+        "outlet": "Game Developer",
+        "title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
+        "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
+        "date": "2026-12-02T19:13:27.000Z",
+        "host": "www.gamedeveloper.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+        "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
+        "date": "2026-12-02T17:52:30.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "State of Decay 3 Debuts First in Early Access on PC, with a Full PS5 Version Later",
+        "url": "https://www.pushsquare.com/news/2026/12/state-of-decay-3-debuts-first-in-early-access-on-pc-with-a-full-ps5-version-later",
+        "date": "2026-12-02T15:45:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2027-03-02",
+      "value": "March 2, 2027",
+      "outlets": [
+        "Xbox Wire",
+        "Game Developer"
+      ],
+      "hasPrimary": true,
+      "corroboration": 2,
+      "context": "Summary State of Decay 3 will launch into XBOX PC Game Preview on March 2, 2027.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
+        "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:2030:players",
+      "value": "2026, players",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "Since the Alpha began in May 2026, players have been testing systems, reporting issues, and telling the team what they want from the game.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "date",
+      "key": "d:2027-03-04",
+      "value": "March 4, 2027",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The next game in the creature-collecting series just got its release date trailer during the PC Gaming Show: Most Wanted—you'll be able to get your hands on it March 4, 2027.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:10",
+      "value": "$10",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "You'll need to use the code PCGS26 on checkout:\n\nSurfshark Starter: $10 Gift Card ($XXX per month) Surfshark One: $20 Gift Card ($XXX per month) Surfshark One+: $30 Gift Card ($XXX per month)\n\nAll Surfshark plans include the VPN and email aliasing to keep your real address masked and spam-free.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:20",
+      "value": "$20",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "You'll need to use the code PCGS26 on checkout:\n\nSurfshark Starter: $10 Gift Card ($XXX per month) Surfshark One: $20 Gift Card ($XXX per month) Surfshark One+: $30 Gift Card ($XXX per month)\n\nAll Surfshark plans include the VPN and email aliasing to keep your real address masked and spam-free.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:30",
+      "value": "$30",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "You'll need to use the code PCGS26 on checkout:\n\nSurfshark Starter: $10 Gift Card ($XXX per month) Surfshark One: $20 Gift Card ($XXX per month) Surfshark One+: $30 Gift Card ($XXX per month)\n\nAll Surfshark plans include the VPN and email aliasing to keep your real address masked and spam-free.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com",
+      "value": "https:\\/\\/www.pcgamer.com\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "1 Thief: The Dark Project Remastered review 2 SteelSeries Sensei Pro review 3 Razer Huntsman V3 HE Magnetic 8 KHz Tenkeyless review 4 Apple Studio Display XDR review 5 Warhammer 40,000: Dawn of War 4 review US edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/\"},{\"locale\":\"GB\",\"translatedText\":\"Looks like you're in the UK!",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we first met them we were really impressed with their expertise",
+      "value": "we first met them, we were really impressed with their expertise,",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\" we first met them, we were really impressed with their expertise,\" Holt said.",
+      "urls": [
+        "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "they never exploited the time pressure that we were under yet they met our timelines",
+      "value": "They never exploited the time pressure that we were under, yet they met our timelines,",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"They never exploited the time pressure that we were under, yet they met our timelines,\" Holt said.",
+      "urls": [
+        "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "last thing in the long form agreement there s this provision i love to tell this story and it s basically like a collaboration idea",
+      "value": "last thing in the long form agreement, there's this provision, I love to tell this story, and it's basically like a collaboration idea,",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\" last thing in the long form agreement, there's this provision, I love to tell this story, and it's basically like a collaboration idea,\" he explained.",
+      "urls": [
+        "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we re very proud of the polish level that we re delivering on this",
+      "value": "We're very proud of the polish level that we're delivering on this,",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"We're very proud of the polish level that we're delivering on this,\" Holt said.",
+      "urls": [
+        "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we x27 re also excited to announce secret mode the publisher behind star wars galactic racer as the new publisher for the state of decay franchise",
+      "value": "We&#x27;re also excited to announce Secret Mode, the publisher behind Star Wars: Galactic Racer, as the new publisher for the State of Decay franchise,",
+      "outlets": [
+        "Game Developer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"We&#x27;re also excited to announce Secret Mode, the publisher behind Star Wars: Galactic Racer, as the new publisher for the State of Decay franchise,\" reads the post.",
+      "urls": [
+        "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "these are people that have been in our shoes before and they really get what we do",
+      "value": "These are people that have been in our shoes before and they really get what we do,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"These are people that have been in our shoes before and they really get what we do,\" studio head Philip Holt said in a chat with IGN.",
+      "urls": [
+        "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "in their long form publishing agreement",
+      "value": "in their long form publishing agreement:",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "He also mentioned a \"provision\" in their long form publishing agreement: \"Should we find ourselves in disagreement, the principles of both firms get together and sort of work it out and before we resort to legal remedy.",
+      "urls": [
+        "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "lovable jank stops being lovable once you put a lsquo 3 on the title certainly",
+      "value": "'lovable jank' stops being lovable once you put a &lsquo;'3' on the title, certainly,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"'lovable jank' stops being lovable once you put a &lsquo;'3' on the title, certainly,\" executive producer Patrick Hooley said.",
+      "urls": [
+        "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 17,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "15 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}
