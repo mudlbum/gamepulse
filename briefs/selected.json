@@ -1,10 +1,40 @@
 {
-  "decided": "2026-12-03T21:54:36.042Z",
+  "decided": "2026-12-04T11:21:48.503Z",
   "publish": true,
-  "reason": "selected on score 50.0",
-  "brief": "2026-12-03-cassette-beasts-2002-finally-gets-a-launch-date.json",
-  "title": "Cassette Beasts 2002 finally gets a launch date",
+  "reason": "selected on score 44.5",
+  "brief": "2026-12-04-its-official-dispatch-is-getting-a-season-2.json",
+  "title": "It’s Official! Dispatch Is Getting A Season 2",
   "considered": [
+    {
+      "file": "2026-12-04-should-you-help-or-refuse-mattia-in-gta-6.json",
+      "title": "Should You Help Or Refuse Mattia In GTA 6?",
+      "pass": false,
+      "reason": "0 of 11 claims corroborated, need 2 — no two outlets agree on anything specific"
+    },
+    {
+      "file": "2026-12-04-should-you-choose-hexia-or-taffeh-galaxy-in-petit-planet.json",
+      "title": "Should you choose Hexia or Taffeh Galaxy in Petit Planet?",
+      "pass": false,
+      "reason": "only 2 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-04-marvels-iron-man-every-hero-and-villain-spotted-in-eas-revea.json",
+      "title": "Marvel’s Iron Man: Every Hero and Villain Spotted in EA’s Reveal Trailer",
+      "pass": false,
+      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-04-its-official-dispatch-is-getting-a-season-2.json",
+      "title": "It’s Official! Dispatch Is Getting A Season 2",
+      "pass": true,
+      "reason": "4/22 claims corroborated · 6 outlets · secondary only · 0h old"
+    },
+    {
+      "file": "2026-12-04-activision-acquires-methodical-games-to-develop-next-halo-ti.json",
+      "title": "Activision acquires Methodical Games to develop next Halo title",
+      "pass": false,
+      "reason": "0 of 12 claims corroborated, need 2 — no two outlets agree on anything specific"
+    },
     {
       "file": "2026-12-03-the-gta-6-physical-map-is-now-available-from-rockstar-games.json",
       "title": "The GTA 6 Physical Map Is Now Available From Rockstar Games",
@@ -15,43 +45,13 @@
       "file": "2026-12-03-mindseye-quietly-removes-the-mission-that-promised-evidence-.json",
       "title": "MindsEye quietly removes the mission that promised 'evidence of the sabotage' against it",
       "pass": true,
-      "reason": "3/18 claims corroborated · 5 outlets · secondary only · 1h old"
+      "reason": "3/18 claims corroborated · 5 outlets · secondary only · 14h old"
     },
     {
       "file": "2026-12-03-everyones-comparing-marvels-iron-man-to-biowares-anthem.json",
       "title": "Everyone’s Comparing Marvel’s Iron Man To BioWare’s Anthem",
       "pass": false,
       "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-03-cassette-beasts-2002-finally-gets-a-launch-date.json",
-      "title": "Cassette Beasts 2002 finally gets a launch date",
-      "pass": true,
-      "reason": "2/17 claims corroborated · 7 outlets · primary source · 0h old"
-    },
-    {
-      "file": "2026-12-03-activision-acquires-methodical-games-to-develop-next-halo-ti.json",
-      "title": "Activision acquires Methodical Games to develop next Halo title",
-      "pass": false,
-      "reason": "only 8 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-02-xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-.json",
-      "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
-      "pass": false,
-      "reason": "0 of 10 claims corroborated, need 2 — no two outlets agree on anything specific"
-    },
-    {
-      "file": "2026-12-02-state-of-decay-3-finds-a-new-publisher-after-split-from-xbox.json",
-      "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
-      "pass": false,
-      "reason": "only 8 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-02-round-up-the-reviews-are-in-for-rayman-legends-retold.json",
-      "title": "Round Up: The Reviews Are In For Rayman Legends Retold",
-      "pass": false,
-      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
     }
   ]
 }

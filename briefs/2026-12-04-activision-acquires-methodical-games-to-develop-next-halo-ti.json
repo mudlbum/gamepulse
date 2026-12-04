@@ -1,0 +1,246 @@
+{
+  "generated": "2026-12-04T11:21:48.430Z",
+  "workingTitle": "Activision acquires Methodical Games to develop next Halo title",
+  "heat": 42.6,
+  "outletCount": 6,
+  "outlets": [
+    "Game Developer",
+    "Push Square",
+    "Eurogamer",
+    "Pure Xbox",
+    "Kotaku",
+    "IGN"
+  ],
+  "newest": "2026-12-03T20:30:00.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Game Developer",
+        "title": "Activision acquires Methodical Games to develop next Halo title",
+        "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+        "date": "2026-12-03T20:30:00.000Z",
+        "host": "www.gamedeveloper.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "New Halo Developer Announced as Methodical Games, Under Activision",
+        "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision",
+        "date": "2026-12-03T19:15:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+        "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+        "date": "2026-12-03T18:18:10.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Xbox Officially Acquires New Studio To Develop The Next Halo Game",
+        "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game",
+        "date": "2026-12-03T17:33:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "Activision Reveals New Studio Making The Next Halo Game",
+        "url": "https://kotaku.com/activision-reveals-new-studio-making-the-next-halo-game-2001003324",
+        "date": "2026-12-03T17:15:37.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Halo's New Developer Announced by Activision",
+        "url": "https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games",
+        "date": "2026-12-03T17:05:00.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "build an open world survival scavenging and extraction multiplayer pvpve game",
+      "value": "build an open world survival scavenging and extraction multiplayer PvPvE game.",
+      "outlets": [
+        "Game Developer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "In 2023, Methodical Games raised funding from VC firm Bitkraft to \"build an open world survival scavenging and extraction multiplayer PvPvE game.\" It is unclear if such a game ever actually started development, if Activision intends for that project to continue to be worked on, or if work on it will be shifted to the new Halo title.",
+      "urls": [
+        "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "true to the universe gameplay and experiences that have made the franchise so special to players around the world",
+      "value": "true to the universe, gameplay, and experiences that have made the franchise so special to players around the world",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "As well as trying to make the IP's greatest entry yet, the game will stay \"true to the universe, gameplay, and experiences that have made the franchise so special to players around the world\".",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "with the community when the time is right",
+      "value": "with the community when the time is right",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Methodical Games will announce its Halo project \"with the community when the time is right\", according to today's statement, so in other words: you won't be seeing it publicly for quite some time.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:1000000:copies",
+      "value": "1 million copies",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "and i bought every killzone and reistance , but resistance 3 ( a game that i loved) barely sold 1 million copies.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:500000000",
+      "value": "$500 million",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Steam tracked it at 4-12 million players, combined it has been said to have had 20 million total players and over $500 million in revenue.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:20000000:units",
+      "value": "20 million units",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "And I don't need it to sell 20 million units for me to say that.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "it s been announced that a newly acquired group of",
+      "value": ", it's been announced that a newly acquired group of",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business \"reset\", it's been announced that a newly acquired group of \"industry veterans\" will create the next Halo game.",
+      "urls": [
+        "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "the halo community and games in market",
+      "value": "the Halo community and games in-market",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "As part of Sharma's radical shake-up, which saw the jettisoning and closure of several first-party studios and which will ultimately see 3,200 employees lose their jobs, Halo Studios was effectively reduced to a support studio focusing on \"the Halo community and games in-market\".",
+      "urls": [
+        "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "experience across some of gaming s most recognised franchises including titanfall halo gears of war fortnite destiny call of duty and apex legends",
+      "value": "experience across some of gaming's most recognised franchises, including Titanfall, Halo, Gears of War, Fortnite, Destiny, Call of Duty, and Apex Legends.",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "In a blog post announcing Methodical as the new steward of Halo, Activision also highlighted the team's \"experience across some of gaming's most recognised franchises, including Titanfall, Halo, Gears of War, Fortnite, Destiny, Call of Duty, and Apex Legends.\" It added that Methodical's hiring is an \"important step in the company's commitment to Halo\".",
+      "urls": [
+        "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "from the beginning our commitment has been to assemble a purpose built team to shape the future of halo",
+      "value": "From the beginning, our commitment has been to assemble a purpose-built team to shape the future of Halo,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"From the beginning, our commitment has been to assemble a purpose-built team to shape the future of Halo,\" Activision president Rob Kostich wrote in an statement.",
+      "urls": [
+        "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "become a dedicated activision studio focused on the franchise bringing its collective experience and creative vision to one of gaming s most iconic universes",
+      "value": "become a dedicated Activision studio focused on the franchise, bringing its collective experience and creative vision to one of gaming’s most iconic universes",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Xbox and Activision are announcing that they've acquired a new studio called Methodical Games to develop the next entry in the Halo series, planned to \"become a dedicated Activision studio focused on the franchise, bringing its collective experience and creative vision to one of gaming’s most iconic universes\".",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "the studio has never built a game before",
+      "value": "The studio has never built a game before.",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"The studio has never built a game before.\" Is this a joke?",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 12,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

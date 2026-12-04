@@ -1,0 +1,241 @@
+{
+  "generated": "2026-12-04T11:21:46.616Z",
+  "workingTitle": "Should You Help Or Refuse Mattia In GTA 6?",
+  "heat": 114.9,
+  "outletCount": 9,
+  "outlets": [
+    "GameSpot",
+    "PC Gamer",
+    "IGN",
+    "Polygon",
+    "Kotaku",
+    "Pure Xbox",
+    "Eurogamer",
+    "Rock Paper Shotgun",
+    "Push Square"
+  ],
+  "newest": "2026-12-04T09:35:31.000Z",
+  "readableCount": 4,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "PC Gamer",
+        "title": "How to get the Gallivanter Baller ST-D in GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+        "date": "2026-12-04T05:24:23.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "How to get the Ascot Paragon in GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+        "date": "2026-12-04T04:09:36.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "The Biggest GTA 6 Merch Drops We've Found So Far in 2026",
+        "url": "https://www.ign.com/articles/best-grand-theft-auto-6-merchandise",
+        "date": "2026-12-04T00:17:00.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+        "date": "2026-12-03T23:18:34.000Z",
+        "host": "www.pcgamer.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "Should You Help Or Refuse Mattia In GTA 6?",
+        "url": "https://www.gamespot.com/articles/should-you-help-or-refuse-mattia-in-gta-6/",
+        "date": "2026-12-04T09:35:31.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "Should You Take Steroids As Lucia In GTA 6?",
+        "url": "https://www.gamespot.com/articles/should-you-take-steroids-as-lucia-in-gta-6/",
+        "date": "2026-12-04T09:32:46.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:cur:7760",
+      "value": "$7,755",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Bring him the right SUV and he'll give you the $7,755 reward, plus a $5,000 condition bonus if it's in tip-top shape.",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:5000",
+      "value": "$5,000",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Bring him the right SUV and he'll give you the $7,755 reward, plus a $5,000 condition bonus if it's in tip-top shape.",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:16600",
+      "value": "$16,555",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It only spawns here after a conversation with Randy marks it on your map, and he'll reward you with $16,555 upon its safe delivery, with a $5,000 bonus if the Paragon is in pristine condition.",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com",
+      "value": "https:\\/\\/www.pcgamer.com\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "1 Thief: The Dark Project Remastered review 2 SteelSeries Sensei Pro review 3 Razer Huntsman V3 HE Magnetic 8 KHz Tenkeyless review 4 Apple Studio Display XDR review 5 Warhammer 40,000: Dawn of War 4 review US edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/\"},{\"locale\":\"GB\",\"translatedText\":\"Looks like you're in the UK!",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:3790000000",
+      "value": "$3.79 billion",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "With Grand Theft Auto 6 racking up $3.79 billion in sales in its first 24 hours, it seems like just about everyone has played the highest-rated video game of all time.",
+      "urls": [
+        "https://www.ign.com/articles/best-grand-theft-auto-6-merchandise"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:130",
+      "value": "$130",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Travis Scott x Rockstar Games x Nike Air Force 1 Low &#x27;07 GTA 6 limited-edition sneakers were available on Scott’s website and Nike SNKRS for $130 each, but those drops are now over.",
+      "urls": [
+        "https://www.ign.com/articles/best-grand-theft-auto-6-merchandise"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:85",
+      "value": "$84.99.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "However, like other GTA 6 merch, these are popular, and only the black controller is currently available at the PS Store for $84.99.",
+      "urls": [
+        "https://www.ign.com/articles/best-grand-theft-auto-6-merchandise"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2026-11-20",
+      "value": "November 20, 2026",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Beginning on or about November 20, 2026,\" each takedown notice begins, \"unauthorized third parties have unlawfully obtained and distributed online proprietary Xbox and PlayStation 5 builds of GRAND THEFT AUTO VI.",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "beginning on or about november 20 2026",
+      "value": "Beginning on or about November 20, 2026,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Beginning on or about November 20, 2026,\" each takedown notice begins, \"unauthorized third parties have unlawfully obtained and distributed online proprietary Xbox and PlayStation 5 builds of GRAND THEFT AUTO VI.",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 11,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

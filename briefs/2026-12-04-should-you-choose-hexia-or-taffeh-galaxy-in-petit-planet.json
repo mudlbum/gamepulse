@@ -1,0 +1,105 @@
+{
+  "generated": "2026-12-04T11:21:47.125Z",
+  "workingTitle": "Should you choose Hexia or Taffeh Galaxy in Petit Planet?",
+  "heat": 68.3,
+  "outletCount": 5,
+  "outlets": [
+    "Destructoid",
+    "PC Gamer",
+    "Polygon",
+    "GameSpot",
+    "PCGamesN"
+  ],
+  "newest": "2026-12-04T10:57:49.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Destructoid",
+        "title": "Should you choose Hexia or Taffeh Galaxy in Petit Planet?",
+        "url": "https://www.destructoid.com/should-you-choose-hexia-or-taffeh-galaxy-in-petit-planet/",
+        "date": "2026-12-04T10:57:49.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "Destructoid",
+        "title": "Petit Planet Gacha and banners explained",
+        "url": "https://www.destructoid.com/petit-planet-gacha-and-banners-explained/",
+        "date": "2026-12-04T05:28:47.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "All active Petit Planet codes for December 2026 at launch",
+        "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
+        "date": "2026-12-04T04:38:58.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "10 beginner's tips to help your planet flourish in Petit Planet",
+        "url": "https://www.polygon.com/petit-planet-beginners-tips-tricks-guide/",
+        "date": "2026-12-04T01:01:17.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
+        "url": "https://www.polygon.com/petit-planet-hexia-taffeh-galaxy-which-to-pick/",
+        "date": "2026-12-04T01:01:17.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "Destructoid",
+        "title": "How to get Dough in Petit Planet",
+        "url": "https://www.destructoid.com/how-to-get-dough-in-petit-planet/",
+        "date": "2026-12-04T01:00:00.000Z",
+        "host": "www.destructoid.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/life-sim/petit-planet-codes/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/life-sim/petit-planet-codes/"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 2,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
