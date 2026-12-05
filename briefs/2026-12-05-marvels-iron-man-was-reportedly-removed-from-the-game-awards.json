@@ -1,0 +1,104 @@
+{
+  "generated": "2026-12-05T03:58:03.426Z",
+  "workingTitle": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+  "heat": 36.3,
+  "outletCount": 4,
+  "outlets": [
+    "IGN",
+    "Kotaku",
+    "Push Square",
+    "Pure Xbox"
+  ],
+  "newest": "2026-12-04T21:34:32.000Z",
+  "readableCount": 4,
+  "sourceCount": 4,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+        "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+        "date": "2026-12-04T21:34:32.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "EA’s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked",
+        "url": "https://kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231",
+        "date": "2026-12-04T20:00:55.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Debut Marvel's Iron Man Trailer Sets a 2027 Release Window",
+        "url": "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window",
+        "date": "2026-12-03T16:45:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Marvel's Iron Man Releases On Xbox In 2027, And Here's The First Trailer",
+        "url": "https://www.purexbox.com/news/2026/12/marvels-iron-man-releases-on-xbox-in-2027-and-heres-the-first-trailer",
+        "date": "2026-12-03T16:03:00.000Z",
+        "host": "www.purexbox.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "single player action adventure game",
+      "value": "single player action adventure game",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "This is a \"single player action adventure game\" that tells a completely new story in the Iron Man universe.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "an in depth look at the game s ground breaking four quadrant combat high octane thrill of repulsor powered flight range of customization options and much more",
+      "value": "an in-depth look at the game’s ground-breaking four-quadrant combat, high-octane thrill of repulsor-powered flight, range of customization options and much more",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "There, it'll share \"an in-depth look at the game’s ground-breaking four-quadrant combat, high-octane thrill of repulsor-powered flight, range of customization options and much more\".",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:1",
+      "value": "$1",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "@Can-You-Believe-Sith Pay real gold to plate your suit in gold, $1 per square inch.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/debut-marvels-iron-man-trailer-sets-a-2027-release-window"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 3,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

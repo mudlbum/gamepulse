@@ -1,0 +1,169 @@
+{
+  "generated": "2026-12-05T03:58:02.842Z",
+  "workingTitle": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+  "heat": 49,
+  "outletCount": 6,
+  "outlets": [
+    "Eurogamer",
+    "Kotaku",
+    "Destructoid",
+    "IGN",
+    "Push Square",
+    "PlayStation Blog"
+  ],
+  "newest": "2026-12-04T17:58:20.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "PlayStation Blog",
+        "title": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
+        "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+        "date": "2026-12-04T16:00:45.000Z",
+        "host": "blog.playstation.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Eurogamer",
+        "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+        "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+        "date": "2026-12-04T17:58:20.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "Wolverine Gets Free Update Adding Permadeath, Boss Rush, And More Ways To Slice Through Foes",
+        "url": "https://kotaku.com/wolverine-free-december-update-permadeath-boss-rush-2001004226",
+        "date": "2026-12-04T17:41:49.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Destructoid",
+        "title": "Free update for Marvel’s Wolverine adds replayability, an X-Men 97 suit, and more",
+        "url": "https://www.destructoid.com/free-update-marvels-wolverine-replayability-xmen97-suit-more/",
+        "date": "2026-12-04T17:25:36.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Marvel's Wolverine Update Adds Expanded Combat Options, New Suit, Nightmare Trials, and More",
+        "url": "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
+        "date": "2026-12-04T16:47:18.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
+        "url": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
+        "date": "2026-12-04T16:30:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2026-12-04",
+      "value": "December 4, 2026",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "December 4, 2026December 4, 2026 Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more 12 0 110 Like this Also included are new Endless Gauntlet and Nightmare Trials, Suit, and quality-of-life improvements\n\nHey everyone!",
+      "urls": [
+        "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:1.003.000",
+      "value": "update 1.003.000",
+      "outlets": [
+        "IGN",
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "Those who already completed the story will still be able to make use of their new options, though, with update 1.003.000 also adding four new Nightmare Trials.",
+      "urls": [
+        "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
+        "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "otherwise underwhelming old school romp that reminds us how far action games have come",
+      "value": "otherwise underwhelming, old-school romp that reminds us how far action games have come.",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "While our Chris Tapsell enjoyed Logan's role in the story, Eurogamer's Wolverine review called it an \"otherwise underwhelming, old-school romp that reminds us how far action games have come.\"",
+      "urls": [
+        "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:season:2",
+      "value": "Season 2",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "To unlock that new X-Men &#x27;97 Season 2-inspired suit, players just need to complete the new Nightmare Trials.",
+      "urls": [
+        "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2026-09-15",
+      "value": "September 15, 2026",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Marvel&#x27;s Wolverine launched exclusively for PS5 September 15, 2026.",
+      "urls": [
+        "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "slick and satisfying combat wears thin well before its conclusion so much so that even its strong character work can x27 t quite save it from being anything more than okay",
+      "value": "slick and satisfying combat wears thin well before its conclusion, so much so that even its strong character work can&#x27;t quite save it from being anything more than okay.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "IGN gave it a 6/10 review, saying its \"slick and satisfying combat wears thin well before its conclusion, so much so that even its strong character work can&#x27;t quite save it from being anything more than okay.\"\n\nFinally, you can check out the full patch notes for today&#x27;s update below.",
+      "urls": [
+        "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 6,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "4 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}
