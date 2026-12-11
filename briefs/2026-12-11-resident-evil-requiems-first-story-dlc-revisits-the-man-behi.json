@@ -1,0 +1,108 @@
+{
+  "generated": "2026-12-11T11:51:45.537Z",
+  "workingTitle": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
+  "heat": 82.2,
+  "outletCount": 7,
+  "outlets": [
+    "GameSpot",
+    "PC Gamer",
+    "Kotaku",
+    "Eurogamer",
+    "IGN",
+    "Nintendo Life",
+    "Push Square"
+  ],
+  "newest": "2026-12-11T10:11:51.000Z",
+  "readableCount": 4,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "PC Gamer",
+        "title": "Resident Evil: Veronica is coming fall 2027",
+        "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
+        "date": "2026-12-11T04:17:40.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "Here’s Your First Look At Resident Evil: Veronica Gameplay",
+        "url": "https://kotaku.com/resident-evil-code-veronica-remake-trailer-game-awards-claire-2001007054",
+        "date": "2026-12-11T03:53:26.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
+        "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+        "date": "2026-12-11T03:45:30.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Capcom Debuts Resident Evil Veronica Cutscenes and Gameplay",
+        "url": "https://www.ign.com/articles/capcom-debuts-resident-evil-veronica-cutscenes-and-gameplay",
+        "date": "2026-12-11T03:42:21.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
+        "url": "https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors/",
+        "date": "2026-12-11T10:11:51.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "Resident Evil: Veronica Trailer Teases Fall Release",
+        "url": "https://www.gamespot.com/articles/resident-evil-veronica-trailer-teases-fall-release/",
+        "date": "2026-12-11T03:45:52.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 2,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

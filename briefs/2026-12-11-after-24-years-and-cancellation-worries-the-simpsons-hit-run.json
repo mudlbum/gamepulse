@@ -1,0 +1,151 @@
+{
+  "generated": "2026-12-11T11:51:45.844Z",
+  "workingTitle": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+  "heat": 79.7,
+  "outletCount": 8,
+  "outlets": [
+    "Eurogamer",
+    "Pure Xbox",
+    "Nintendo Life",
+    "Xbox Wire",
+    "PC Gamer",
+    "Kotaku",
+    "Push Square",
+    "PlayStation Blog"
+  ],
+  "newest": "2026-12-11T08:34:40.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Xbox Wire",
+        "title": "The Simpsons: Hit & Run Returns Summer 2027",
+        "url": "https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/",
+        "date": "2026-12-11T02:33:04.000Z",
+        "host": "news.xbox.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Eurogamer",
+        "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+        "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+        "date": "2026-12-11T08:34:40.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "The Simpsons: Hit & Run Gets Remastered In 2027, And It's An Xbox First-Party Game",
+        "url": "https://www.purexbox.com/news/2026/12/the-simpsons-hit-and-run-gets-remastered-in-2027-and-its-an-xbox-first-party-game",
+        "date": "2026-12-11T02:36:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "The Simpsons Hit & Run Is Getting A Switch 2 Remaster In Summer 2027",
+        "url": "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027",
+        "date": "2026-12-11T02:35:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+        "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+        "date": "2026-12-11T02:32:12.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "The Simpsons: Hit & Run Remake Is Real, And It’s Out Next Year",
+        "url": "https://kotaku.com/the-simpsons-hit-run-remake-is-real-and-its-out-next-year-2001007073",
+        "date": "2026-12-11T02:31:32.000Z",
+        "host": "kotaku.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "version",
+      "key": "v:build:1.5.0",
+      "value": "Version 1.5.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nMetroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:23.6.0",
+      "value": "Update 23.6.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nMetroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-04-19",
+      "value": "April 19, 2027",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Activision says more will be revealed April 19, 2027, which is apparently \"World Simpsons Day\".",
+      "urls": [
+        "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 5,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "generated": "2026-12-11T11:51:46.144Z",
+  "workingTitle": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
+  "heat": 77.2,
+  "outletCount": 7,
+  "outlets": [
+    "IGN",
+    "PC Gamer",
+    "Polygon",
+    "Kotaku",
+    "Rock Paper Shotgun",
+    "Pure Xbox",
+    "PCGamesN"
+  ],
+  "newest": "2026-12-11T10:39:19.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
+        "url": "https://www.ign.com/articles/ready-or-not-spinoff-warrants-interview-gta-6",
+        "date": "2026-12-11T10:39:19.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "How to get the Devil's Rope Gauntlet in GTA 6",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+        "date": "2026-12-11T06:04:45.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
+        "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
+        "date": "2026-12-11T05:31:17.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
+        "url": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+        "date": "2026-12-11T04:34:51.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
+        "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
+        "date": "2026-12-11T04:15:34.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "GTA 6 Wins Best Game Direction at The Game Awards 2026",
+        "url": "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
+        "date": "2026-12-11T03:47:43.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i would ve loved to have my music on gta6 i m so fucking bitter",
+      "value": "I would've loved to have my music on gta6 i'm so fucking bitter,",
+      "outlets": [
+        "Polygon"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"I would've loved to have my music on gta6 i'm so fucking bitter,\" Doja Cat wrote in a post.",
+      "urls": [
+        "https://www.polygon.com/doja-cat-the-game-awards-gta-6/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "eat my dick all yall i love your stupid fuckin bitch ass game",
+      "value": "eat my dick all yall i love your stupid fuckin bitch ass game.",
+      "outlets": [
+        "Polygon"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Then, in a follow-up directed toward Rockstar Games, Doja Cat wrote,​​​​​​​ \"eat my dick all yall i love your stupid fuckin bitch ass game.\"\n\nShe ended her outburst with a personal message​​​​​​​.",
+      "urls": [
+        "https://www.polygon.com/doja-cat-the-game-awards-gta-6/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "you broke my heart pinche culero",
+      "value": "You broke my heart pinche culero,",
+      "outlets": [
+        "Polygon"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"You broke my heart pinche culero,\" Doja wrote to Rockstar.",
+      "urls": [
+        "https://www.polygon.com/doja-cat-the-game-awards-gta-6/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "you keep us motivated and slightly terrified every day to make sure we re doing all we can to deliver for you",
+      "value": "You keep us motivated and slightly terrified every day to make sure we're doing all we can, to deliver for you.",
+      "outlets": [
+        "Polygon"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"You keep us motivated and slightly terrified every day to make sure we're doing all we can, to deliver for you.\"\n\nThe Rockstar developer continued, \"If there's one thing that all of the games nominated in this category tonight share, it's that people still want great single-player experiences of all shapes and sizes.",
+      "urls": [
+        "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 6,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
