@@ -1,0 +1,279 @@
+{
+  "generated": "2026-12-12T12:02:13.316Z",
+  "workingTitle": "‘We take human rights seriously:’ Microsoft responds to Big Walk developer’s calls to boycott XBOX and ‘Free Palestine’",
+  "heat": 37.4,
+  "outletCount": 6,
+  "outlets": [
+    "Destructoid",
+    "Rock Paper Shotgun",
+    "Eurogamer",
+    "Kotaku",
+    "Xbox Wire",
+    "Pure Xbox"
+  ],
+  "newest": "2026-12-11T15:39:18.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Xbox Wire",
+        "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+        "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+        "date": "2026-12-11T04:20:00.000Z",
+        "host": "news.xbox.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Destructoid",
+        "title": "‘We take human rights seriously:’ Microsoft responds to Big Walk developer’s calls to boycott XBOX and ‘Free Palestine’",
+        "url": "https://www.destructoid.com/microsoft-responds-to-big-walk-developers-tga-speech/",
+        "date": "2026-12-11T15:39:18.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards…",
+        "url": "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
+        "date": "2026-12-11T10:37:10.000Z",
+        "host": "www.rockpapershotgun.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+        "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+        "date": "2026-12-11T10:26:50.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "Microsoft Responds To Big Walk Dev’s Call To Cancel Game Pass And Boycott Xbox: ‘We Take Human Rights Seriously’",
+        "url": "https://kotaku.com/microsoft-responds-to-big-walk-devs-call-to-cancel-game-pass-and-boycott-xbox-we-take-human-rights-seriously-2001007531",
+        "date": "2026-12-11T07:11:17.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Roundup: All The Xbox Announcements From The Game Awards 2026 Showcase",
+        "url": "https://www.purexbox.com/news/2026/12/roundup-all-the-xbox-announcements-from-the-game-awards-2026-showcase",
+        "date": "2026-12-11T04:15:00.000Z",
+        "host": "www.purexbox.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "version",
+      "key": "v:season:3",
+      "value": "Season 3",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "XBOX brought news to this year’s show as well, with the return of The Simpsons: Hit & Run, a release date and new footage for Spyro: A Realm Beyond, the announcement that Halo and World of Warcraft will be part of the next season of Prime Video’s ‘Secret Level,’ the news that ‘Fallout’ Season 3 arrives next summer, and the reveal of Forza Horizon 6: Racers Paradise.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-04-02",
+      "value": "April 2, 2027",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "We saw a brand-new trailer for Spyro: A Realm Beyond, launching April 2, 2027.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-01-21",
+      "value": "January 21, 2027",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "Fans got a first look at Forza Horizon 6: Racers Paradise, a new expansion arriving January 21, 2027.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-01-13",
+      "value": "January 13, 2027",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "Meanwhile, fans can also look forward to ‘Fallout Shelter: The Experiment,’ a new reality competition series inspired by the Fallout universe, premiering January 13, 2027.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "during their acceptance speech for",
+      "value": "during their acceptance speech for",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Sean Velasco and Alec Faulkner of Mina the Hollower developer Yacht Club Games also yelled \"free Palestine\" during their acceptance speech for \"Best Independent Game\".",
+      "urls": [
+        "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "a culture of intimidation retaliation and oppression",
+      "value": "a culture of intimidation, retaliation and oppression",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Last year, a former Microsoft employee told RPS during a lengthy investigation that internal criticism of Microsoft's Israeli military connections had met with \"a culture of intimidation, retaliation and oppression\".",
+      "urls": [
+        "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "and i couldn t stand up here talking about the impact we have on each other and the world without saying this free palestine",
+      "value": "And I couldn't stand up here talking about the impact we have on each other and the world without saying this: Free Palestine,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"And I couldn't stand up here talking about the impact we have on each other and the world without saying this: Free Palestine,\" the Melbourne-based developer said on stage.",
+      "urls": [
+        "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we respect the right of creators and players to express their views",
+      "value": "We respect the right of creators and players to express their views,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"We respect the right of creators and players to express their views,\" a Microsoft spokesperson told Eurogamer.",
+      "urls": [
+        "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "the company then pointed to the investigation s findings and the",
+      "value": "The company then pointed to the investigation's findings and the",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Following an investigation into the use of Microsoft technology by the Israeli Ministry of Defense, Microsoft discontinued certain cloud storage and AI services to the Ministry and has strengthened its oversight and safeguards.\" The company then pointed to the investigation's findings and the \"actions Microsoft is taking.\"\n\nThis isn't the first time House House has advocated for Palestine.",
+      "urls": [
+        "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "microsoft is perhaps the most complicit tech company in israel s illegal occupation apartheid regime and ongoing genocide against 2 3 million palestinians in gaza",
+      "value": "Microsoft is perhaps the most complicit tech company in Israel's illegal occupation, apartheid regime and ongoing genocide against 2.3 million Palestinians in Gaza,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Microsoft is perhaps the most complicit tech company in Israel's illegal occupation, apartheid regime and ongoing genocide against 2.3 million Palestinians in Gaza,\" the group's website said.",
+      "urls": [
+        "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "it provides the israeli military with azure cloud and ai services that are central to accelerating israel s genocide of 2 3 million palestinians in the illegally occupied gaza strip",
+      "value": "It provides the Israeli military with Azure cloud and AI services that are central to accelerating Israel's genocide of 2.3 million Palestinians in the illegally occupied Gaza Strip.",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"It provides the Israeli military with Azure cloud and AI services that are central to accelerating Israel's genocide of 2.3 million Palestinians in the illegally occupied Gaza Strip.\"",
+      "urls": [
+        "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-01-26",
+      "value": "January 26, 2027",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "With Unbridled Strength and a staggering force, Tifa from the Final Fantasy VII Remake Series dives into Street Fighter 6 on January 26, 2027!",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/roundup-all-the-xbox-announcements-from-the-game-awards-2026-showcase"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-04-29",
+      "value": "April 29, 2027",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The dark fantasy action-RPG, Lords of the Fallen II arrives April 29, 2027.",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/roundup-all-the-xbox-announcements-from-the-game-awards-2026-showcase"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "cancel game pass boycott xbox",
+      "value": "cancel Game Pass, boycott Xbox",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Though they won't have been too happy that their biggest mention was \"cancel Game Pass, boycott Xbox\" and that one of the multi-award winning games is purposefully and vocally avoiding Xbox.",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/roundup-all-the-xbox-announcements-from-the-game-awards-2026-showcase"
+      ]
+    }
+  ],
+  "factCount": 4,
+  "evidenceCount": 14,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "10 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

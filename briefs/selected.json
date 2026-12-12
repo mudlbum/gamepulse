@@ -1,10 +1,40 @@
 {
-  "decided": "2026-12-11T11:51:46.441Z",
+  "decided": "2026-12-12T12:02:13.955Z",
   "publish": true,
-  "reason": "selected on score 59.0",
+  "reason": "selected on score 50.9",
   "brief": "2026-12-11-microsoft-issues-statement-in-response-to-big-walk-devs-xbox.json",
   "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
   "considered": [
+    {
+      "file": "2026-12-12-we-take-human-rights-seriously-microsoft-responds-to-big-wal.json",
+      "title": "‘We take human rights seriously:’ Microsoft responds to Big Walk developer’s calls to boycott XBOX and ‘Free Palestine’",
+      "pass": true,
+      "reason": "4/14 claims corroborated · 6 outlets · primary source · 20h old"
+    },
+    {
+      "file": "2026-12-12-spyro-a-realm-beyond-heres-what-comes-in-each-edition.json",
+      "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
+      "pass": true,
+      "reason": "2/11 claims corroborated · 5 outlets · primary source · 16h old"
+    },
+    {
+      "file": "2026-12-12-injustice-3-character-roster-revealed.json",
+      "title": "Injustice 3 Character Roster Revealed",
+      "pass": false,
+      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-12-how-to-get-the-scourers-fort-map-in-hollow-knight-silksong-s.json",
+      "title": "How to get the Scourer’s Fort map in Hollow Knight: Silksong Sea of Sorrow",
+      "pass": false,
+      "reason": "only 3 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-12-grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-that.json",
+      "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
+      "pass": false,
+      "reason": "only 6 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
     {
       "file": "2026-12-11-resident-evil-requiems-first-story-dlc-revisits-the-man-behi.json",
       "title": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
@@ -21,37 +51,7 @@
       "file": "2026-12-11-microsoft-issues-statement-in-response-to-big-walk-devs-xbox.json",
       "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
       "pass": true,
-      "reason": "4/14 claims corroborated · 9 outlets · primary source · 1h old"
-    },
-    {
-      "file": "2026-12-11-bioshock-memento-mori-five-major-details-from-the-trailer-ex.json",
-      "title": "BioShock Memento Mori: Five Major Details From the Trailer Explained",
-      "pass": false,
-      "reason": "0 of 11 claims corroborated, need 2 — no two outlets agree on anything specific"
-    },
-    {
-      "file": "2026-12-11-after-24-years-and-cancellation-worries-the-simpsons-hit-run.json",
-      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
-      "pass": false,
-      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-05-theres-a-fortune-teller-in-gta-6-who-knows-all-your-secrets.json",
-      "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
-      "pass": false,
-      "reason": "only 1/6 source bodies were readable — nothing to fact-check against"
-    },
-    {
-      "file": "2026-12-05-marvels-iron-man-was-reportedly-removed-from-the-game-awards.json",
-      "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
-      "pass": false,
-      "reason": "only 3 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-05-level-5-boss-promises-to-relax-professor-layton-and-the-new-.json",
-      "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
-      "pass": false,
-      "reason": "only 6 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+      "reason": "4/14 claims corroborated · 9 outlets · primary source · 25h old"
     }
   ]
 }

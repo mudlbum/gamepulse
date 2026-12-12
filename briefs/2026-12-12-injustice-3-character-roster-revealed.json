@@ -1,0 +1,177 @@
+{
+  "generated": "2026-12-12T12:02:13.082Z",
+  "workingTitle": "Injustice 3 Character Roster Revealed",
+  "heat": 57.9,
+  "outletCount": 6,
+  "outlets": [
+    "Nintendo Life",
+    "Push Square",
+    "Kotaku",
+    "IGN",
+    "GameSpot",
+    "Eurogamer"
+  ],
+  "newest": "2026-12-12T06:30:00.000Z",
+  "readableCount": 5,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Nintendo Life",
+        "title": "Injustice 3 Character Roster Revealed",
+        "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+        "date": "2026-12-12T06:30:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Guide: Injustice 3 Roster: All Confirmed Characters & Rumours",
+        "url": "https://www.pushsquare.com/news/2026/12/injustice-3-roster-all-confirmed-characters-and-rumours",
+        "date": "2026-12-12T02:00:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "Injustice 3’s $300 Collector’s Edition May Have Revealed More Of The Roster",
+        "url": "https://kotaku.com/injustice-3-playable-characters-collectors-edition-reveal-2001007899",
+        "date": "2026-12-11T19:30:23.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Injustice 3 Trailer: Every Hero and Villain in the DC Game",
+        "url": "https://www.ign.com/articles/injustice-3-trailer-every-hero-and-villain-in-the-dc-game",
+        "date": "2026-12-11T18:41:53.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Harley Quinn Is a Pre-Order Bonus for Injustice 3 on PS5",
+        "url": "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5",
+        "date": "2026-12-11T15:30:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "Why Is The Injustice 3 TGA Trailer Lying To Me?",
+        "url": "https://www.gamespot.com/articles/why-is-the-injustice-3-tga-trailer-lying-to-me/",
+        "date": "2026-12-11T18:25:35.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "version",
+      "key": "v:build:1.5.0",
+      "value": "Version 1.5.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nNintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:23.6.0",
+      "value": "Update 23.6.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nNintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:300",
+      "value": "$300",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The game’s $300 (!!) special edition, on top of including some digital goodies, also comes with a sculpture of Batman and Superman fighting.",
+      "urls": [
+        "https://kotaku.com/injustice-3-playable-characters-collectors-edition-reveal-2001007899"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:70",
+      "value": "$69.99",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Those who put down their money early for the fighter will also get exclusive beta access, and this applies to both the Standard Edition ($69.99/£69.99) and Premium Edition ($109.99/£89.99).",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:110",
+      "value": "$109.99",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Those who put down their money early for the fighter will also get exclusive beta access, and this applies to both the Standard Edition ($69.99/£69.99) and Premium Edition ($109.99/£89.99).",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:9500000:copies",
+      "value": "9.5 million copies",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "@TrollOfWar Mortal Kombat 1 selling 9.5 million copies might sound impressive in isolation, but context matters.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "a couple months later followed by the",
+      "value": "a couple months later, followed by the",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "A few months after release, they're going to come up with the \"complete edition\", just to launch the \"ultra complete edition\" a couple months later, followed by the \"really ultra complete edition\" and so on...",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/harley-quinn-is-a-pre-order-bonus-for-injustice-3-on-ps5"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "generated": "2026-12-12T12:02:13.559Z",
+  "workingTitle": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
+  "heat": 36.1,
+  "outletCount": 5,
+  "outlets": [
+    "Kotaku",
+    "PlayStation Blog",
+    "Game Developer",
+    "PC Gamer",
+    "Nintendo Life"
+  ],
+  "newest": "2026-12-11T21:45:51.000Z",
+  "readableCount": 5,
+  "sourceCount": 5,
+  "games": [
+    "Grand Theft Auto VI"
+  ],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "PlayStation Blog",
+        "title": "Share of the Week: Grand Theft Auto VI",
+        "url": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
+        "date": "2026-12-11T17:00:32.000Z",
+        "host": "blog.playstation.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Kotaku",
+        "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
+        "url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
+        "date": "2026-12-11T21:45:51.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Game Developer",
+        "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+        "url": "https://www.gamedeveloper.com/console/untitled",
+        "date": "2026-12-11T16:52:12.000Z",
+        "host": "www.gamedeveloper.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+        "date": "2026-12-11T04:34:23.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
+        "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+        "date": "2026-12-11T04:15:00.000Z",
+        "host": "www.nintendolife.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2026-12-11",
+      "value": "December 11, 2026",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "December 11, 2026December 11, 2026 Share of the Week: Grand Theft Auto VI 2 0 34 Like this Players headed down to Leonida\n\nLast week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2026-12-16",
+      "value": "December 16, 2026",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "THEME: Grand Theft Auto VI – Jason and Lucia SUBMIT BY: 11:59 PM PT on December 16, 2026\n\nNext week, share portraits of Jason and Lucia in Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "why does it look like that",
+      "value": "Why does it look like that?",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The first thing a lot of people said when the game was announced was some version of \"Why does it look like that?\" Meanwhile Pokopia won while being the first Nintendo property to normalize key cards.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "but blooms more along the lines of",
+      "value": "but blooms more along the lines of",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "NTE is short for Neverness to Everness, this year's standout freemium which is often described as \"anime GTA\" but blooms more along the lines of \"True Crime meets Roadside Picnic and SCP Foundation with a few pages out of Genshin Impact\".",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 6,
+  "ourData": [
+    {
+      "game": "Grand Theft Auto VI",
+      "note": "Not currently in our tracked Steam top 60."
+    }
+  ],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "4 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

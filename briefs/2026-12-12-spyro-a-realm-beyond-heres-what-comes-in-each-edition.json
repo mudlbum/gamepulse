@@ -1,0 +1,239 @@
+{
+  "generated": "2026-12-12T12:02:13.862Z",
+  "workingTitle": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
+  "heat": 35.2,
+  "outletCount": 5,
+  "outlets": [
+    "IGN",
+    "Pure Xbox",
+    "Nintendo Life",
+    "Eurogamer",
+    "Xbox Wire"
+  ],
+  "newest": "2026-12-11T19:50:55.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Xbox Wire",
+        "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
+        "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+        "date": "2026-12-11T02:55:00.000Z",
+        "host": "news.xbox.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
+        "url": "https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
+        "date": "2026-12-11T19:50:55.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "The Duskbloods: Here’s What Comes in Each Edition",
+        "url": "https://www.ign.com/articles/the-duskbloods-switch-2-where-to-buy",
+        "date": "2026-12-11T15:42:31.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Spyro: A Realm Beyond Receives April 2027 Release Date For Xbox Game Pass",
+        "url": "https://www.purexbox.com/news/2026/12/spyro-a-realm-beyond-receives-april-2027-release-date-for-xbox-game-pass",
+        "date": "2026-12-11T03:04:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Spyro: A Realm Beyond Takes Flight On Switch 2 In April 2027",
+        "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027",
+        "date": "2026-12-11T03:00:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
+        "url": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+        "date": "2026-12-11T02:56:10.000Z",
+        "host": "www.eurogamer.net"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2027-04-02",
+      "value": "April 2, 2027",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "During The Game Awards, Spyro fans got their first in-depth look at the world, characters and gameplay of the upcoming Spyro: A Realm Beyond, alongside the news that the game will launch on April 2, 2027.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:80",
+      "value": "$79.99.",
+      "outlets": [
+        "IGN",
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "It comes with the game, plus the following digital extras:\n\nIf you don&#x27;t own the Reignited trilogy, which contains remasters of the original Spyro trilogy, you can get it bundled with the deluxe edition of the new game for $79.99.",
+      "urls": [
+        "https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
+        "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:cur:10000000",
+      "value": "$10 m",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The digital deluxe edition costs $10 more than the standard edition.",
+      "urls": [
+        "https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
+        "https://www.ign.com/articles/the-duskbloods-switch-2-where-to-buy"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-03-18",
+      "value": "March 18, 2027",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "FromSoft’s next game is The Duskbloods, a Nintendo Switch 2 exclusive that’s set to release on March 18, 2027.",
+      "urls": [
+        "https://www.ign.com/articles/the-duskbloods-switch-2-where-to-buy"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:190",
+      "value": "$189.99",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The digital-only deluxe edition comes with the game, plus the following digital extras:\n\nThe collector’s edition costs $189.99 and comes with the following items:\n\nA Duskblood-themed Switch 2 console is also coming out alongside the game.",
+      "urls": [
+        "https://www.ign.com/articles/the-duskbloods-switch-2-where-to-buy"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-04-07",
+      "value": "April 7, 2027",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The release date for the new Spyro game is now April 7, 2027.",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/spyro-a-realm-beyond-receives-april-2027-release-date-for-xbox-game-pass"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "built to send the purple dragon soaring higher than ever",
+      "value": "built to send the purple dragon soaring higher than ever",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The game itself is a \"bold new adventure\", described as a \"new evolution\" and \"built to send the purple dragon soaring higher than ever\".",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/spyro-a-realm-beyond-receives-april-2027-release-date-for-xbox-game-pass"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:60",
+      "value": "$59.99",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The standard edition is priced at $59.99 with a digital deluxe at $69.99.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:70",
+      "value": "$69.99.",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The standard edition is priced at $59.99 with a digital deluxe at $69.99.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:1.5.0",
+      "value": "Version 1.5.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nNintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:23.6.0",
+      "value": "Update 23.6.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nNintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 11,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "9 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

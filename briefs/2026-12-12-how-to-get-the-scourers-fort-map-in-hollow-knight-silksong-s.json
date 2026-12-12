@@ -1,0 +1,133 @@
+{
+  "generated": "2026-12-12T12:02:12.757Z",
+  "workingTitle": "How to get the Scourer’s Fort map in Hollow Knight: Silksong Sea of Sorrow",
+  "heat": 65.7,
+  "outletCount": 6,
+  "outlets": [
+    "Destructoid",
+    "GameSpot",
+    "Kotaku",
+    "PC Gamer",
+    "Push Square",
+    "Pure Xbox"
+  ],
+  "newest": "2026-12-12T06:22:58.000Z",
+  "readableCount": 5,
+  "sourceCount": 6,
+  "games": [
+    "Hollow Knight: Silksong"
+  ],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Destructoid",
+        "title": "How to get the Scourer’s Fort map in Hollow Knight: Silksong Sea of Sorrow",
+        "url": "https://www.destructoid.com/how-to-get-the-scourers-fort-map-in-hollow-knight-silksong-sea-of-sorrow/",
+        "date": "2026-12-12T06:22:58.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "Destructoid",
+        "title": "All Chime Bell locations in Hollow Knight: Silksong Sea of Sorrow",
+        "url": "https://www.destructoid.com/all-chime-bell-locations-in-hollow-knight-silksong-sea-of-sorrow/",
+        "date": "2026-12-11T21:40:00.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "How To Get Started In Silksong’s Sea Of Sorrow DLC",
+        "url": "https://kotaku.com/how-to-get-started-in-silksongs-sea-of-sorrow-dlc-2001007912",
+        "date": "2026-12-11T21:00:21.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+        "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+        "date": "2026-12-11T20:56:18.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "All Silksong Squib Jig locations",
+        "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
+        "date": "2026-12-11T19:10:15.000Z",
+        "host": "www.pcgamer.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "How To Solve The Strength of The Sea Riddle In Hollow Knight Silksong Sea of Sorrow",
+        "url": "https://www.gamespot.com/articles/how-to-solve-the-strength-of-the-sea-riddle-in-hollow-knight-silksong-sea-of-sorrow/",
+        "date": "2026-12-11T21:36:31.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "a new crest new tools new quests new friends new foes and new secrets",
+      "value": "a new crest, new tools, new quests, new friends, new foes, and new secrets,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "According to Team Cherry's description, Sea of Sorrow is a hefty addition, adding \"a new crest, new tools, new quests, new friends, new foes, and new secrets,\" and even more.",
+      "urls": [
+        "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+        "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+        "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 3,
+  "ourData": [
+    {
+      "game": "Hollow Knight: Silksong",
+      "concurrent": 156963,
+      "rank": 8,
+      "change24h": 466.2,
+      "note": "From our own leaderboard — original data, safe to cite as ours."
+    }
+  ],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
