@@ -1,0 +1,186 @@
+{
+  "generated": "2026-12-17T02:55:46.116Z",
+  "workingTitle": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
+  "heat": 81.1,
+  "outletCount": 9,
+  "outlets": [
+    "Game Developer",
+    "Rock Paper Shotgun",
+    "Eurogamer",
+    "GameSpot",
+    "Nintendo Life",
+    "Push Square",
+    "IGN",
+    "Kotaku",
+    "Xbox Wire"
+  ],
+  "newest": "2026-12-16T19:01:00.000Z",
+  "readableCount": 5,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Game Developer",
+        "title": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
+        "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards",
+        "date": "2026-12-16T19:01:00.000Z",
+        "host": "www.gamedeveloper.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked",
+        "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+        "date": "2026-12-16T18:00:00.000Z",
+        "host": "www.rockpapershotgun.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
+        "url": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+        "date": "2026-12-16T17:34:30.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards",
+        "url": "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards",
+        "date": "2026-12-16T16:00:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "KOTOR's PS5 Remake Was Meant to Close The Game Awards, Xbox Leak Almost Led to Its Removal",
+        "url": "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal",
+        "date": "2026-12-16T15:30:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "Star Wars: KOTOR Remake Trailer Almost Got Pulled From The Game Awards, Report Says",
+        "url": "https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says/",
+        "date": "2026-12-16T16:07:22.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "quote",
+      "key": "and given the scope of what saber is doing and the future stuff we want to announce with those guys i can t imagine that we couldn t work something out",
+      "value": "haven't paid anything and given the scope of what Saber is doing and the future stuff we want to announce with those guys, I can't imagine that we couldn't work something out.",
+      "outlets": [
+        "Rock Paper Shotgun",
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "Saber's CEO Matt Karch told the outlet the publisher \"haven't paid anything and given the scope of what Saber is doing and the future stuff we want to announce with those guys, I can't imagine that we couldn't work something out.\"\n\nWhile The Game Awards gives out some of its titular trophies during the stream - who would've guessed?",
+      "urls": [
+        "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+        "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "so far we haven t paid anything",
+      "value": "So far we haven't paid anything,",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"So far we haven't paid anything,\" he told Bloomberg.",
+      "urls": [
+        "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "would have been a real problem for us",
+      "value": "would have been a real problem for us",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Keighley has not provided comment on the matter, however Saber Chief Executive Officer Matt Karch noted that he heard talk of the trailer being potentially pulled, which he says \"would have been a real problem for us\".",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "cgi trailer with zero gameplay",
+      "value": "CGI trailer with zero gameplay",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Maybe I have a selective memory for this kind of thing but has anyone else noticed the trend of \"CGI trailer with zero gameplay\" has returned in full force?",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:23.6.0",
+      "value": "Update 23.6.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Nintendo Expands Switch Online's SNES Library With Three More Titles\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nZelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nRound Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:1.5.0",
+      "value": "Version 1.5.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Nintendo Expands Switch Online's SNES Library With Three More Titles\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nZelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nRound Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/report-claims-geoff-keighley-almost-pulled-star-wars-kotor-remake-from-the-game-awards"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "geoff asked saber to pay for the spot",
+      "value": "Geoff asked Saber to pay for the spot",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "This report of \"Geoff asked Saber to pay for the spot\" when he knew exactly it was MS who messed up with the leak sounds weird, as if someone wants to create a big drama between Geoff and Saber.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/kotors-ps5-remake-was-meant-to-close-the-game-awards-xbox-leak-almost-led-to-its-removal"
+      ]
+    }
+  ],
+  "factCount": 1,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "6 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

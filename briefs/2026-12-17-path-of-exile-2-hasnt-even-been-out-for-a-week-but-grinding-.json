@@ -1,0 +1,264 @@
+{
+  "generated": "2026-12-17T02:55:46.526Z",
+  "workingTitle": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+  "heat": 58.9,
+  "outletCount": 6,
+  "outlets": [
+    "IGN",
+    "Destructoid",
+    "Polygon",
+    "PC Gamer",
+    "Rock Paper Shotgun",
+    "PCGamesN"
+  ],
+  "newest": "2026-12-16T22:34:19.000Z",
+  "readableCount": 5,
+  "sourceCount": 6,
+  "games": [
+    "Path of Exile 2"
+  ],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+        "url": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+        "date": "2026-12-16T22:34:19.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "How to complete 'Bubbling Respite' in Path of Exile 2",
+        "url": "https://www.polygon.com/path-of-exile-2-poe-bubbling-respite-cauldron-keeper-act-3/",
+        "date": "2026-12-16T21:22:20.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
+        "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+        "date": "2026-12-16T21:05:07.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get…",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
+        "date": "2026-12-16T14:06:53.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League…",
+        "url": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
+        "date": "2026-12-16T12:30:00.000Z",
+        "host": "www.rockpapershotgun.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "Best faction to pick in Path of Exile 2 Conquerors of Wraeclast League",
+        "url": "https://www.destructoid.com/best-faction-to-pick-in-path-of-exile-2-conquerors-of-wraeclast-league/",
+        "date": "2026-12-16T21:47:07.000Z",
+        "host": "www.destructoid.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "figure",
+      "key": "f:n:682000:players",
+      "value": "682,000 players",
+      "outlets": [
+        "IGN",
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone according to SteamDB.",
+      "urls": [
+        "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "not yet fully investigated changes that need to be made",
+      "value": "not yet fully investigated changes that need to be made",
+      "outlets": [
+        "IGN",
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "The other new class, Duelist, is also getting some new updates, but the developer admits that it has \"not yet fully investigated changes that need to be made\" to it.",
+      "urls": [
+        "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "what we x27 re working on",
+      "value": "what we&#x27;re working on,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Grinding Gear Games posted a blog titled \"what we&#x27;re working on,\" celebrating the huge launch and talking about some feedback it&#x27;s recieved from players, and it looks like pretty much every corner of the game is getting some love.",
+      "urls": [
+        "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "there were quite a few things in the endgame that didn t get enough balance attention before launch",
+      "value": "There were quite a few things in the endgame that didn't get enough balance attention before launch,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "But in a blog posted on its website, Grinding Gear concedes that it arrived in a less-than-ideal state: \"There were quite a few things in the endgame that didn't get enough balance attention before launch,\" Grinding Gear writes.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "so there are a lot of changes happening here",
+      "value": "So there are a lot of changes happening here.",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"So there are a lot of changes happening here.\"\n\nBasically, players have reported that the endgame is too hard, so Grinding Gear is implementing numerous changes to make it easier.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "vampires implicitly gain more power the more vampires you have placed on the battlefield",
+      "value": "Vampires implicitly gain more power the more Vampires you have placed on the battlefield,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Vampires implicitly gain more power the more Vampires you have placed on the battlefield,\" the developer writes.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "this no longer applies to vampires in the enemy army but still applies to any in your army",
+      "value": "This no longer applies to vampires in the enemy army, but still applies to any in your army.",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"This no longer applies to vampires in the enemy army, but still applies to any in your army.\" I always thought growing more powerful in numbers was typically a zombie trait.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/"
+      ]
+    },
+    {
+      "kind": "percent",
+      "key": "p:up:28",
+      "value": "increased by 28%",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "On the Duelist front, Grinding Gear admit to not being entirely sure of the changes that need to be made, though Cyclone has been changed so that the minimum channel time has been shortened, and base damage has been increased by 28%.",
+      "urls": [
+        "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "which appears after your army is fully destroyed which will retreat from the mission with your army intact",
+      "value": "which appears after your army is fully destroyed which will retreat from the mission with your army intact.",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "A retreat button has also been added once your army is fully destroyed, \"which appears after your army is fully destroyed which will retreat from the mission with your army intact.\"\n\nI do wonder if there is just a bit too much going on in Path of Exile 2 for it to be that approachable.",
+      "urls": [
+        "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 11,
+  "ourData": [
+    {
+      "game": "Path of Exile 2",
+      "concurrent": 329615,
+      "rank": 3,
+      "change24h": -14.7,
+      "note": "From our own leaderboard — original data, safe to cite as ours."
+    }
+  ],
+  "relatedPatchNotes": [
+    {
+      "game": "Path of Exile 2",
+      "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's…",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1852363463724536"
+    },
+    {
+      "game": "Path of Exile",
+      "title": "Improvements to Core Item Drops",
+      "url": "https://www.pathofexile.com/forum/view-thread/4016748"
+    }
+  ],
+  "usable": true,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "9 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

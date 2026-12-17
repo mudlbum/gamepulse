@@ -1,0 +1,192 @@
+{
+  "generated": "2026-12-17T02:55:46.994Z",
+  "workingTitle": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+  "heat": 53.8,
+  "outletCount": 5,
+  "outlets": [
+    "Nintendo Life",
+    "Xbox Wire",
+    "Push Square",
+    "PlayStation Blog",
+    "IGN"
+  ],
+  "newest": "2026-12-17T00:55:00.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Xbox Wire",
+        "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+        "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
+        "date": "2026-12-17T00:30:00.000Z",
+        "host": "news.xbox.com"
+      },
+      {
+        "outlet": "PlayStation Blog",
+        "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+        "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+        "date": "2026-12-16T22:31:16.000Z",
+        "host": "blog.playstation.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Nintendo Life",
+        "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+        "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+        "date": "2026-12-17T00:55:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
+        "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+        "date": "2026-12-17T00:00:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Mega Man: Dual Override English Voice Actors Officially Revealed",
+        "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+        "date": "2026-12-17T00:00:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Mega Man: Dual Override Gets A Final Release Date In New Trailer",
+        "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
+        "date": "2026-12-16T22:30:00.000Z",
+        "host": "www.nintendolife.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "figure",
+      "key": "f:cur:40",
+      "value": "$39.99",
+      "outlets": [
+        "Push Square",
+        "PlayStation Blog",
+        "Nintendo Life"
+      ],
+      "hasPrimary": true,
+      "corroboration": 3,
+      "context": "All pre-orders for the Standard Edition ($39.99/£34.99) will come with the ‘Helmetless Skin’ and ‘Prototype Support Chips Set’.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+        "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:50",
+      "value": "$49.99",
+      "outlets": [
+        "Push Square",
+        "PlayStation Blog",
+        "Nintendo Life"
+      ],
+      "hasPrimary": true,
+      "corroboration": 3,
+      "context": "There’ll also be a Deluxe Edition ($49.99/£44.99) featuring the following, alongside the abovementioned pre-order bonuses:\n\nSo, will you be picking up Mega Man: Dual Override day one?",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+        "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2026-12-16",
+      "value": "December 16, 2026",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "December 16, 2026December 16, 2026 Mega Man: Dual Override launches April 23 on PS5 & PS4 4 0 18 Like this New details to kick off the Road to 40th Anniversary with the Blue Bomber.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-04-23",
+      "value": "April 23, 2027",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "To start the celebration early, we presented the Mega Man Anniversary Special featuring new details on Mega Man: Dual Override, including the release date on April 23, 2027.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "version",
+      "key": "v:build:23.6.0",
+      "value": "Update 23.6.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Nintendo Expands Switch Online's SNES Library With Three More Titles\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nZelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nRound Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:1.5.0",
+      "value": "Version 1.5.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Nintendo Expands Switch Online's SNES Library With Three More Titles\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nZelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes\n\nRound Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters",
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed",
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "mysterious new character melo",
+      "value": "mysterious new character Melo",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Here's the cast list, including each Robot Master (Astro Man R and Magnet Man R will also feature):\n\nCapcom has also confirmed the voice actors for the Japanese release:\n\nAs you can see, there's also of the \"mysterious new character Melo\", who makes her debut appearance and will be played by Leader Looi.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed"
+      ]
+    }
+  ],
+  "factCount": 4,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "2 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "3 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

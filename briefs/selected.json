@@ -1,57 +1,57 @@
 {
-  "decided": "2026-12-12T12:02:13.955Z",
+  "decided": "2026-12-17T02:55:47.566Z",
   "publish": true,
-  "reason": "selected on score 50.9",
-  "brief": "2026-12-11-microsoft-issues-statement-in-response-to-big-walk-devs-xbox.json",
-  "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
+  "reason": "selected on score 35.8",
+  "brief": "2026-12-17-path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-.json",
+  "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
   "considered": [
+    {
+      "file": "2026-12-17-the-real-reason-out-of-touch-corporate-leaders-think-ai-can-.json",
+      "title": "The Real Reason Out-Of-Touch Corporate Leaders Think AI Can Make GTA 6",
+      "pass": false,
+      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-17-report-the-game-awards-asked-for-cash-to-keep-leaked-star-wa.json",
+      "title": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
+      "pass": false,
+      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-17-path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-.json",
+      "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+      "pass": true,
+      "reason": "2/11 claims corroborated · 6 outlets · secondary only · 4h old"
+    },
+    {
+      "file": "2026-12-17-mega-man-dual-override-sees-the-return-of-eight-robot-master.json",
+      "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+      "pass": false,
+      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-17-bungie-veteran-officially-joins-new-halo-studio.json",
+      "title": "Bungie Veteran Officially Joins New Halo Studio",
+      "pass": false,
+      "reason": "1 of 10 claims corroborated, need 2 — no two outlets agree on anything specific"
+    },
     {
       "file": "2026-12-12-we-take-human-rights-seriously-microsoft-responds-to-big-wal.json",
       "title": "‘We take human rights seriously:’ Microsoft responds to Big Walk developer’s calls to boycott XBOX and ‘Free Palestine’",
-      "pass": true,
-      "reason": "4/14 claims corroborated · 6 outlets · primary source · 20h old"
+      "pass": false,
+      "reason": "newest source is 131h old, limit 36h"
     },
     {
       "file": "2026-12-12-spyro-a-realm-beyond-heres-what-comes-in-each-edition.json",
       "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
-      "pass": true,
-      "reason": "2/11 claims corroborated · 5 outlets · primary source · 16h old"
+      "pass": false,
+      "reason": "newest source is 127h old, limit 36h"
     },
     {
       "file": "2026-12-12-injustice-3-character-roster-revealed.json",
       "title": "Injustice 3 Character Roster Revealed",
       "pass": false,
       "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-12-how-to-get-the-scourers-fort-map-in-hollow-knight-silksong-s.json",
-      "title": "How to get the Scourer’s Fort map in Hollow Knight: Silksong Sea of Sorrow",
-      "pass": false,
-      "reason": "only 3 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-12-grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-that.json",
-      "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
-      "pass": false,
-      "reason": "only 6 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-11-resident-evil-requiems-first-story-dlc-revisits-the-man-behi.json",
-      "title": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
-      "pass": false,
-      "reason": "only 2 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-11-ready-or-not-spinoff-warrants-does-what-gta-6-did-so-well-bu.json",
-      "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
-      "pass": false,
-      "reason": "only 6 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-11-microsoft-issues-statement-in-response-to-big-walk-devs-xbox.json",
-      "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
-      "pass": true,
-      "reason": "4/14 claims corroborated · 9 outlets · primary source · 25h old"
     }
   ]
 }

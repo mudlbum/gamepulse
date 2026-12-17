@@ -1,0 +1,217 @@
+{
+  "generated": "2026-12-17T02:55:47.498Z",
+  "workingTitle": "Bungie Veteran Officially Joins New Halo Studio",
+  "heat": 49,
+  "outletCount": 5,
+  "outlets": [
+    "Polygon",
+    "PC Gamer",
+    "Pure Xbox",
+    "Destructoid",
+    "IGN"
+  ],
+  "newest": "2026-12-16T23:06:21.000Z",
+  "readableCount": 4,
+  "sourceCount": 5,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Polygon",
+        "title": "Bungie Veteran Officially Joins New Halo Studio",
+        "url": "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+        "date": "2026-12-16T23:06:21.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+        "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+        "date": "2026-12-16T22:24:36.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Bungie Veteran Hired By New 'Halo Studio' Methodical Games",
+        "url": "https://www.purexbox.com/news/2026/12/bungie-veteran-hired-by-new-halo-studio-methodical-games",
+        "date": "2026-12-16T21:00:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
+        "url": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+        "date": "2026-12-16T19:40:50.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "Activision’s new Halo team reenlists Bungie veteran who worked on the series during its glory days",
+        "url": "https://www.destructoid.com/activision-new-halo-team-bungie-veteran-series-glory-days/",
+        "date": "2026-12-16T20:07:33.000Z",
+        "host": "www.destructoid.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "quote",
+      "key": "i couldn t be more stoked to reveal that i ve started a new role as narrative design director with the ridiculously experienced and talented teams at methodical and activision",
+      "value": "I couldn&#x27;t be more stoked to reveal that I&#x27;ve started a new role as Narrative Design Director with the ridiculously experienced and talented teams at Methodical and Activision,",
+      "outlets": [
+        "Polygon",
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "\"I couldn&#x27;t be more stoked to reveal that I&#x27;ve started a new role as Narrative Design Director with the ridiculously experienced and talented teams at Methodical and Activision,\" said Cowan in a statement on LinkedIn.",
+      "urls": [
+        "https://www.polygon.com/new-halo-game-studio-methodical-games/",
+        "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "having one opportunity to work with a franchise like halo is special",
+      "value": "Having one opportunity to work with a franchise like Halo is special,",
+      "outlets": [
+        "Polygon"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Having one opportunity to work with a franchise like Halo is special,\" Cowan said.",
+      "urls": [
+        "https://www.polygon.com/new-halo-game-studio-methodical-games/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "long before destiny 2 hit the high points of forsaken the witch queen or the final shape hell before there was even a destiny 2 the taken king was peak destiny",
+      "value": "Long before Destiny 2 hit the high points of Forsaken, The Witch Queen, or The Final Shape—hell, before there was even a Destiny 2—The Taken King was peak Destiny,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Long before Destiny 2 hit the high points of Forsaken, The Witch Queen, or The Final Shape—hell, before there was even a Destiny 2—The Taken King was peak Destiny,\" PC Gamer's Lincoln Carpenter wrote in 2025.",
+      "urls": [
+        "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "going back to the world of halo after all these years is not something i planned on or anticipated until very recently but these characters are dear to my heart and i know they still have stories to tell",
+      "value": "Going back to the world of Halo after all these years is not something I planned on or anticipated until very recently, but these characters are dear to my heart, and I know they still have stories to tell,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Going back to the world of Halo after all these years is not something I planned on or anticipated until very recently, but these characters are dear to my heart, and I know they still have stories to tell,\" Cowan wrote in a LinkedIn update.",
+      "urls": [
+        "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i m honored to help tell them",
+      "value": "I'm honored to help tell them.",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"I'm honored to help tell them.\"\n\nKeep up to date with the most important stories and the best deals, as picked by the PC Gamer team.",
+      "urls": [
+        "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com",
+      "value": "https:\\/\\/www.pcgamer.com\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "1 Grand Theft Auto: Vice City review (2003) 2 Guns Of Eschaton review 3 Maono PD200W review 4 Thief: The Dark Project Remastered review 5 SteelSeries Sensei Pro review US edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/\"},{\"locale\":\"GB\",\"translatedText\":\"Looks like you're in the UK!",
+      "urls": [
+        "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "if i were to make another halo these days i bet many of you would not like it",
+      "value": "If I were to make another Halo these days, I bet many of you would not like it,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"If I were to make another Halo these days, I bet many of you would not like it,\" he said at the time.",
+      "urls": [
+        "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "he also revealed that he would",
+      "value": "He also revealed that he would",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It would not be &#x27;everyone&#x27;s&#x27; Halo.\"\n\nHe also revealed that he would \"bench\" the current Halo lore, finding a way to respect it, but build something new that would entice both longtime fans and newcomers alike.",
+      "urls": [
+        "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games"
+      ]
+    }
+  ],
+  "factCount": 1,
+  "evidenceCount": 10,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "9 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

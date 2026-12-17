@@ -1,0 +1,151 @@
+{
+  "generated": "2026-12-17T02:55:45.607Z",
+  "workingTitle": "The Real Reason Out-Of-Touch Corporate Leaders Think AI Can Make GTA 6",
+  "heat": 90.2,
+  "outletCount": 8,
+  "outlets": [
+    "GameSpot",
+    "IGN",
+    "Kotaku",
+    "PC Gamer",
+    "Eurogamer",
+    "Nintendo Life",
+    "Push Square",
+    "Pure Xbox"
+  ],
+  "newest": "2026-12-17T00:40:07.000Z",
+  "readableCount": 3,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+        "url": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+        "date": "2026-12-16T18:10:55.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "24 Advanced GTA 6 Tips You Probably Didn’t Know About",
+        "url": "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942",
+        "date": "2026-12-16T18:00:26.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "What to Expect from GTA 6 in 2027",
+        "url": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
+        "date": "2026-12-16T18:00:00.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "The Real Reason Out-Of-Touch Corporate Leaders Think AI Can Make GTA 6",
+        "url": "https://www.gamespot.com/articles/the-real-reason-out-of-touch-corporate-leaders-think-ai-can-make-gta-6/",
+        "date": "2026-12-17T00:40:07.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "GTA 6 Has Me Trying To Be A Better Criminal",
+        "url": "https://www.gamespot.com/articles/gta-6-has-me-trying-to-be-a-better-criminal/",
+        "date": "2026-12-16T22:00:00.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "GTA 6 Is The Perfect Relationship Litmus Test",
+        "url": "https://www.gamespot.com/articles/gta-6-is-the-perfect-relationship-litmus-test/",
+        "date": "2026-12-16T17:01:14.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "date",
+      "key": "d:2013-09-13",
+      "value": "September 13, 2013",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Historically, Rockstar has tended to wait between 12 and 18 months after the initial console release before launching its games on PC — GTA 5 originally arrived on PS3 and Xbox 360 on September 13, 2013, before coming to Windows on April 14, 2015.",
+      "urls": [
+        "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2015-04-14",
+      "value": "April 14, 2015",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Historically, Rockstar has tended to wait between 12 and 18 months after the initial console release before launching its games on PC — GTA 5 originally arrived on PS3 and Xbox 360 on September 13, 2013, before coming to Windows on April 14, 2015.",
+      "urls": [
+        "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2019-11-05",
+      "value": "November 5, 2019",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Red Dead Redemption 2 made the same move on November 5, 2019, following its October 26, 2018, PS4 and Xbox One launch.",
+      "urls": [
+        "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2018-10-26",
+      "value": "October 26, 2018",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Red Dead Redemption 2 made the same move on November 5, 2019, following its October 26, 2018, PS4 and Xbox One launch.",
+      "urls": [
+        "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:5000000000",
+      "value": "$5 billion",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "GTA 6 has already made over $5 billion, which should just about be enough to keep the lights on, meaning Online can be polished ahead of its release.",
+      "urls": [
+        "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 5,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
