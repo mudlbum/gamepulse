@@ -1,0 +1,162 @@
+{
+  "generated": "2026-12-18T01:51:50.530Z",
+  "workingTitle": "How To Unlock The DSLR Camera In GTA 6",
+  "heat": 108.3,
+  "outletCount": 9,
+  "outlets": [
+    "GameSpot",
+    "IGN",
+    "PC Gamer",
+    "Polygon",
+    "Destructoid",
+    "Pure Xbox",
+    "Push Square",
+    "Eurogamer",
+    "Rock Paper Shotgun"
+  ],
+  "newest": "2026-12-17T23:53:41.000Z",
+  "readableCount": 3,
+  "sourceCount": 6,
+  "games": [
+    "Red Dead Redemption 2"
+  ],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+        "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+        "date": "2026-12-17T22:14:34.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "The first 10 GTA 6 mods we want when it comes to PC",
+        "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+        "date": "2026-12-17T19:28:13.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "GTA 6 Mod Adds Number One Fan Request That May Never Officially Happen",
+        "url": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/",
+        "date": "2026-12-17T18:46:49.000Z",
+        "host": "www.polygon.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "How To Unlock The DSLR Camera In GTA 6",
+        "url": "https://www.gamespot.com/articles/gta-6-dslr-camera-secret-hidden-device/",
+        "date": "2026-12-17T23:53:41.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "How To Get Lucia’s Bunny Pajamas In GTA 6",
+        "url": "https://www.gamespot.com/articles/gta-6-bunny-pajamas-lucia-freddies-bunker-stay/",
+        "date": "2026-12-17T23:38:35.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "The Best Snapmatic Posts And Users To Follow In GTA 6",
+        "url": "https://www.gamespot.com/articles/gta-6-best-snapmatic-posts-users/",
+        "date": "2026-12-17T23:27:01.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "the single most impressive video game",
+      "value": "the single most impressive video game,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "GTA 6, which our review described as \"the single most impressive video game,\" has been ripe for merch opportunities.",
+      "urls": [
+        "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:200",
+      "value": "$200",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The bulk of Sideshow’s currently available sixth scale collectibles are priced between $200 and $300.",
+      "urls": [
+        "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:300",
+      "value": "$300.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The bulk of Sideshow’s currently available sixth scale collectibles are priced between $200 and $300.",
+      "urls": [
+        "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 5,
+  "ourData": [
+    {
+      "game": "Red Dead Redemption 2",
+      "concurrent": 33645,
+      "rank": 28,
+      "change24h": -4.1,
+      "note": "From our own leaderboard — original data, safe to cite as ours."
+    }
+  ],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

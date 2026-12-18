@@ -1,10 +1,40 @@
 {
-  "decided": "2026-12-17T02:55:47.566Z",
+  "decided": "2026-12-18T01:51:51.998Z",
   "publish": true,
-  "reason": "selected on score 35.8",
+  "reason": "selected on score 28.2",
   "brief": "2026-12-17-path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-.json",
   "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
   "considered": [
+    {
+      "file": "2026-12-18-the-state-of-nintendo-switch-2-and-1-i-guess-in-2026.json",
+      "title": "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
+      "pass": false,
+      "reason": "0 of 15 claims corroborated, need 2 — no two outlets agree on anything specific"
+    },
+    {
+      "file": "2026-12-18-sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressivel.json",
+      "title": "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
+      "pass": false,
+      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-18-how-to-unlock-the-dslr-camera-in-gta-6.json",
+      "title": "How To Unlock The DSLR Camera In GTA 6",
+      "pass": false,
+      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-18-everything-we-know-about-injustice-3.json",
+      "title": "Everything We Know About Injustice 3",
+      "pass": false,
+      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-18-6-underappreciated-games-to-buy-in-the-steam-winter-sale.json",
+      "title": "6 underappreciated games to buy in the Steam Winter Sale",
+      "pass": false,
+      "reason": "0 of 13 claims corroborated, need 2 — no two outlets agree on anything specific"
+    },
     {
       "file": "2026-12-17-the-real-reason-out-of-touch-corporate-leaders-think-ai-can-.json",
       "title": "The Real Reason Out-Of-Touch Corporate Leaders Think AI Can Make GTA 6",
@@ -21,37 +51,7 @@
       "file": "2026-12-17-path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-.json",
       "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
       "pass": true,
-      "reason": "2/11 claims corroborated · 6 outlets · secondary only · 4h old"
-    },
-    {
-      "file": "2026-12-17-mega-man-dual-override-sees-the-return-of-eight-robot-master.json",
-      "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
-      "pass": false,
-      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-17-bungie-veteran-officially-joins-new-halo-studio.json",
-      "title": "Bungie Veteran Officially Joins New Halo Studio",
-      "pass": false,
-      "reason": "1 of 10 claims corroborated, need 2 — no two outlets agree on anything specific"
-    },
-    {
-      "file": "2026-12-12-we-take-human-rights-seriously-microsoft-responds-to-big-wal.json",
-      "title": "‘We take human rights seriously:’ Microsoft responds to Big Walk developer’s calls to boycott XBOX and ‘Free Palestine’",
-      "pass": false,
-      "reason": "newest source is 131h old, limit 36h"
-    },
-    {
-      "file": "2026-12-12-spyro-a-realm-beyond-heres-what-comes-in-each-edition.json",
-      "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
-      "pass": false,
-      "reason": "newest source is 127h old, limit 36h"
-    },
-    {
-      "file": "2026-12-12-injustice-3-character-roster-revealed.json",
-      "title": "Injustice 3 Character Roster Revealed",
-      "pass": false,
-      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+      "reason": "2/11 claims corroborated · 6 outlets · secondary only · 27h old"
     }
   ]
 }

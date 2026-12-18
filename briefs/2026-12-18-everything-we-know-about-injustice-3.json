@@ -1,0 +1,165 @@
+{
+  "generated": "2026-12-18T01:51:51.941Z",
+  "workingTitle": "Everything We Know About Injustice 3",
+  "heat": 36.2,
+  "outletCount": 4,
+  "outlets": [
+    "Kotaku",
+    "Xbox Wire",
+    "Eurogamer",
+    "PC Gamer"
+  ],
+  "newest": "2026-12-17T19:20:56.000Z",
+  "readableCount": 4,
+  "sourceCount": 4,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Xbox Wire",
+        "title": "Everything You Need to Know From the STRANGER THAN HEAVEN Special Show",
+        "url": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/",
+        "date": "2026-12-17T17:30:00.000Z",
+        "host": "news.xbox.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Kotaku",
+        "title": "Everything We Know About Injustice 3",
+        "url": "https://kotaku.com/injustice-3-characters-release-date-roster-trailer-game-awards-2001010350",
+        "date": "2026-12-17T19:20:56.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+        "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+        "date": "2026-12-17T17:27:30.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+        "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+        "date": "2026-12-17T01:59:34.000Z",
+        "host": "www.pcgamer.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2027-01-15",
+      "value": "January 15, 2027",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "The show recapped everything players need to know about the upcoming action-adventure game before diving into some exciting reveals in anticipation of the game’s upcoming release on January 15, 2027.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:cur:300",
+      "value": "$300,",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "As I mentioned before, Injustice 3 is getting a collector’s edition that costs a whopping $300, as well as a “premium” edition that includes early access to the game and all the DLC characters as they roll out.",
+      "urls": [
+        "https://kotaku.com/injustice-3-characters-release-date-roster-trailer-game-awards-2001010350"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2027-04-07",
+      "value": "April 7, 2027",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Exodus's release date is April 7, 2027 for PC (Steam), PlayStation 5, and Xbox Series X/S.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/exodus-guide/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "who wants to live forever",
+      "value": "Who Wants to Live Forever,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Fittingly set to a reimagined version of Queen's \"Who Wants to Live Forever,\" the trailer gives us a glimpse of the Celestials' frightening power, intimate scenes with companions, and more of the alien species Jun will encounter among the stars.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/exodus-guide/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com",
+      "value": "https:\\/\\/www.pcgamer.com\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "1 Grand Theft Auto: Vice City review (2003) 2 Guns Of Eschaton review 3 Maono PD200W review 4 Thief: The Dark Project Remastered review 5 SteelSeries Sensei Pro review US edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/\"},{\"locale\":\"GB\",\"translatedText\":\"Looks like you're in the UK!",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/exodus-guide/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/exodus-guide/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/exodus-guide/"
+      ]
+    }
+  ],
+  "factCount": 1,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "6 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

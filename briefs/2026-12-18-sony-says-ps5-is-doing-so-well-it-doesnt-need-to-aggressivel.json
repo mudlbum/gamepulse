@@ -1,0 +1,167 @@
+{
+  "generated": "2026-12-18T01:51:51.778Z",
+  "workingTitle": "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
+  "heat": 39,
+  "outletCount": 4,
+  "outlets": [
+    "Kotaku",
+    "Destructoid",
+    "GameSpot",
+    "Push Square"
+  ],
+  "newest": "2026-12-17T21:49:12.000Z",
+  "readableCount": 2,
+  "sourceCount": 4,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Kotaku",
+        "title": "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
+        "url": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413",
+        "date": "2026-12-17T21:49:12.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+        "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+        "date": "2026-12-17T18:00:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "Sony thinks it doesn’t have to ‘push a generational transition aggressively’ and move to the PS6 just yet",
+        "url": "https://www.destructoid.com/sony-does-not-want-to-rush-ps6/",
+        "date": "2026-12-17T20:21:45.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+        "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+        "date": "2026-12-17T19:49:19.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "figure",
+      "key": "f:cur:1000",
+      "value": "$1,000,",
+      "outlets": [
+        "Kotaku",
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "Between the PS5 continuing to sell surprisingly well and the AI race jacking up the potential price of next-gen consoles above $1,000, the platform holder seems content to usher players into a future hardware ecosystem as slowly as possible.",
+      "urls": [
+        "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413",
+        "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:n:100000000:units",
+      "value": "100 million units",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Speaking with analyst Yasuo Nakane from Mizuho Securities, the suit explained that PlayStation does not need to chase “hardware penetration”, as the PS5 has already sold over 100 million units.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:500",
+      "value": "$500",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Even the Switch 2 is $500+ and that isn’t really PS5 power, it’s PS4 Pro maybe.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:700",
+      "value": "$700",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "So like $700 PS5 digital, discontinue the Pro and have $1000 PS6.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we believe in generations",
+      "value": "We believe in generations",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Even the PS5 had the initial vision being \"We believe in generations\" before Jim Ryan pivoted to heavy crossgen a few months before launch.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:600",
+      "value": "$600,",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I don't think Sony would see a postive uptake of released systems unless the systers were $600, so why even move faster than where the market demans would be.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "better resolution and more frames",
+      "value": "better resolution and more frames",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Im not interested in either ps6 or helix if all they offer is \"better resolution and more frames\" or \"your older games will look so much better on $1000+ hardware!\" or \"particle effects!!\" Especially considering how long they'll support the ps5 into the ps6 generation.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      ]
+    }
+  ],
+  "factCount": 1,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "6 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

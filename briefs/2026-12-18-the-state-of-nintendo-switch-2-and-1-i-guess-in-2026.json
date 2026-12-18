@@ -1,0 +1,295 @@
+{
+  "generated": "2026-12-18T01:51:51.306Z",
+  "workingTitle": "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
+  "heat": 43,
+  "outletCount": 4,
+  "outlets": [
+    "Kotaku",
+    "Nintendo Life",
+    "IGN",
+    "Rock Paper Shotgun"
+  ],
+  "newest": "2026-12-17T23:30:10.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [
+    "Nintendo Switch 2"
+  ],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Kotaku",
+        "title": "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
+        "url": "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009",
+        "date": "2026-12-17T23:30:10.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+        "url": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+        "date": "2026-12-17T16:00:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
+        "url": "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price",
+        "date": "2026-12-17T14:00:16.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
+        "url": "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
+        "date": "2026-12-17T05:45:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
+        "url": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
+        "date": "2026-12-16T18:00:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "Craft the visage of your victim's friend by stealing bits of bystanders' faces in SKINFACE, a horror-thriller hitman game that's due out next month",
+        "url": "https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month",
+        "date": "2026-12-15T22:53:50.000Z",
+        "host": "www.rockpapershotgun.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:n:26400000:units",
+      "value": "26.35 million units",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Worldwide, it’s managed to move 26.35 million units at last count.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:600",
+      "value": "$600,",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Both consoles, depending on the version you buy, have been climbing into the $600, $700, $800 range, even up to $900 and $1000 range for the high-end stuff.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:700",
+      "value": "$700,",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Both consoles, depending on the version you buy, have been climbing into the $600, $700, $800 range, even up to $900 and $1000 range for the high-end stuff.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:800",
+      "value": "$800",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Both consoles, depending on the version you buy, have been climbing into the $600, $700, $800 range, even up to $900 and $1000 range for the high-end stuff.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:900",
+      "value": "$900",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Both consoles, depending on the version you buy, have been climbing into the $600, $700, $800 range, even up to $900 and $1000 range for the high-end stuff.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:1000",
+      "value": "$1000",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Both consoles, depending on the version you buy, have been climbing into the $600, $700, $800 range, even up to $900 and $1000 range for the high-end stuff.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:500",
+      "value": "$500,",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The Switch 2 costs $500, admittedly more than it did at launch, but a Black Friday bundle helped people get their hands on it and a copy of Mario Kart World for just that flat $500.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:10",
+      "value": "$10",
+      "outlets": [
+        "Kotaku"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "But I also can’t deny: it’s great to Venmo my friend $10 a year for my eighth-share of our friend group Nintendo Family Plan and get access to all this stuff whenever I want it.",
+      "urls": [
+        "https://kotaku.com/the-state-of-nintendo-switch-2-and-1-i-guess-in-2026-2001010009"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:23.6.0",
+      "value": "Update 23.6.0",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "👀\n\nNintendo Expands Switch Online's SNES Library With Three More Titles\n\nNintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes\n\nRound Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals\n\nBioShock Collection Receives Surprise Update, Now Enhanced On Switch 2",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+        "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month",
+        "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:60",
+      "value": "$59.97.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "And right now, Walmart has dropped the price of physical copies to the all-time low price of $59.97.",
+      "urls": [
+        "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:10000000",
+      "value": "$10 m",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Ocarina of Time is one of the first-party games for which Nintendo charges $10 more for physical copies versus digital.",
+      "urls": [
+        "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:400",
+      "value": "$400",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "And if you don’t have a Switch 2 yet, you can get one, with a pack-in game, for as little as $400 if you follow a few simple steps.",
+      "urls": [
+        "https://www.ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-all-time-low-price"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "nintendo also released its",
+      "value": "Nintendo also released its",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Your Nintendo Switch 2026 Year in Review arrives in January, with personalised stats covering the full 12 months!\"\n\nNintendo also released its \"Year in Review\" for 2025 in January, so the timing doesn't come as a surprise, but it's a nice reminder.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:50",
+      "value": "$49.99,",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Priced at $49.99, the GC pad is more affordable than Nintendo’s offering for NSO while technically delivering more bang for your buck – if you can live with a few irritating quirks, that is.",
+      "urls": [
+        "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "there is more than meets the eye",
+      "value": "there is more than meets the eye.",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "There are police roaming about SKINFACE's Soviet-era-inspired streets who'll give you a good whack for looking different, and even if you do manage to make it into your target's apartment, \"there is more than meets the eye.\" I'm already a fan of the fact that the game's Steam page makes note of it only being two hours long, so I need little more convincing.",
+      "urls": [
+        "https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 15,
+  "ourData": [
+    {
+      "game": "Nintendo Switch 2",
+      "note": "Not currently in our tracked Steam top 60."
+    }
+  ],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
