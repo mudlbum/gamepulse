@@ -1,0 +1,185 @@
+{
+  "generated": "2026-12-21T01:41:55.629Z",
+  "workingTitle": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
+  "heat": 31.4,
+  "outletCount": 6,
+  "outlets": [
+    "Kotaku",
+    "Rock Paper Shotgun",
+    "Nintendo Life",
+    "IGN",
+    "Eurogamer",
+    "GameSpot"
+  ],
+  "newest": "2026-12-19T23:51:53.000Z",
+  "readableCount": 5,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Kotaku",
+        "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
+        "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+        "date": "2026-12-19T23:51:53.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+        "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+        "date": "2026-12-19T22:55:00.000Z",
+        "host": "www.rockpapershotgun.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+        "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+        "date": "2026-12-19T05:45:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
+        "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+        "date": "2026-12-18T21:17:48.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+        "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+        "date": "2026-12-18T18:36:00.000Z",
+        "host": "www.eurogamer.net"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "Vampire Survivors Dev’s New Party Game Is Free For A Limited Time",
+        "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
+        "date": "2026-12-18T18:03:44.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "quote",
+      "key": "accidents happen while up to 4 players throw rocks at each other",
+      "value": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other,",
+      "outlets": [
+        "Rock Paper Shotgun",
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "\"In Vampire Party, accidents happen while up to 4 players throw rocks at each other,\" the game's Steam description reads.",
+      "urls": [
+        "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+        "https://www.eurogamer.net/vampire-survivors-party-game-free"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:1.99",
+      "value": "$1.99.",
+      "outlets": [
+        "Nintendo Life",
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "But even if you miss that window, you can still get the game for just $1.99.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+        "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "wouldn t it be funny if we did",
+      "value": "wouldn't it be funny if we did ?",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did ?\" You know, like cart racing, or pretending a piece of DLC is the final update to their very popular game, or, uh, making a \"couch-like\" party game that is, for some reason, an indie version of Konami's slightly niche PS1 game Poy Poy.",
+      "urls": [
+        "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "release is based on one of the many prototypes the team has created over the years and it s now ready for launch as a",
+      "value": "release is based on one of the many prototypes the team has created over the years, and it's now ready for launch as a",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "In an official post, Poncle says this \"couch-like\" release is based on one of the many prototypes the team has created over the years, and it's now ready for launch as a \"nice little Christmas gift\" for fans.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we thought it d make a nice little christmas gift",
+      "value": "We Thought It'd Make A Nice Little Christmas Gift",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party\n\nRandom: Rayman For Smash?",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "it should take 2 3 hours to try out all the content available",
+      "value": "it should take 2-3 hours to try out all the content available.",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Poncle explained \"it should take 2-3 hours to try out all the content available.\" Don't expect any hidden depth here, though.",
+      "urls": [
+        "https://www.eurogamer.net/vampire-survivors-party-game-free"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "the skill ceiling is low and the game is meant to be just a little time waster to play with friends",
+      "value": "The skill ceiling is low and the game is meant to be just a little time-waster to play with friends.",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"The skill ceiling is low and the game is meant to be just a little time-waster to play with friends.\" A nice holiday surprise, either way.",
+      "urls": [
+        "https://www.eurogamer.net/vampire-survivors-party-game-free"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "5 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

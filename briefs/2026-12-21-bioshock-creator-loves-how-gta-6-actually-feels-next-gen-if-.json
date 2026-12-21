@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-21T01:41:55.938Z",
+  "workingTitle": "BioShock creator loves how GTA 6 actually feels next-gen: ‘If you don’t take risks, then the consumer doesn’t care’",
+  "heat": 28,
+  "outletCount": 3,
+  "outlets": [
+    "Destructoid",
+    "IGN",
+    "GameSpot"
+  ],
+  "newest": "2026-12-20T18:58:17.000Z",
+  "readableCount": 1,
+  "sourceCount": 4,
+  "games": [
+    "ARK: Survival Ascended"
+  ],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+        "url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+        "date": "2026-12-20T15:05:00.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "BioShock creator loves how GTA 6 actually feels next-gen: ‘If you don’t take risks, then the consumer doesn’t care’",
+        "url": "https://www.destructoid.com/ken-levine-says-gta-6-is-innovative-but-says-most-studios-lack-money-to-innovate/",
+        "date": "2026-12-20T18:58:17.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "Where To Get The Best Gray Sweatpants For Jason In GTA 6",
+        "url": "https://www.gamespot.com/articles/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6/",
+        "date": "2026-12-18T17:17:11.000Z",
+        "host": "www.gamespot.com"
+      },
+      {
+        "outlet": "GameSpot",
+        "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+        "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
+        "date": "2026-12-18T17:11:37.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "i love that they x27 re pushing on the immersion",
+      "value": "I love that they&#x27;re pushing on the immersion,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"I love that they&#x27;re pushing on the immersion,\" he said.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 1,
+  "ourData": [
+    {
+      "game": "ARK: Survival Ascended",
+      "concurrent": 29190,
+      "rank": 39,
+      "change24h": -15.7,
+      "note": "From our own leaderboard — original data, safe to cite as ours."
+    }
+  ],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

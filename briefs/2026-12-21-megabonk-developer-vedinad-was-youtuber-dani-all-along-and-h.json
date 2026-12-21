@@ -1,0 +1,302 @@
+{
+  "generated": "2026-12-21T01:41:55.985Z",
+  "workingTitle": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+  "heat": 24.3,
+  "outletCount": 3,
+  "outlets": [
+    "Eurogamer",
+    "PC Gamer",
+    "IGN"
+  ],
+  "newest": "2026-12-20T15:22:40.000Z",
+  "readableCount": 3,
+  "sourceCount": 3,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Eurogamer",
+        "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+        "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+        "date": "2026-12-20T15:22:40.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+        "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+        "date": "2026-12-20T12:41:58.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+        "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+        "date": "2026-12-19T19:28:19.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "figure",
+      "key": "f:n:117000:concurrent",
+      "value": "117,000 concurrent",
+      "outlets": [
+        "Eurogamer",
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "Megabonk sold 20,000 copies on day one, 1 million in two weeks, and 2 million within a month, and peaked at 117,000 concurrent players on Steam on 5th October last year.",
+      "urls": [
+        "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "this is my first paid game and i feel kind of bad and awkward about taking people s money but at the same time i need to get that bread and milk so it is what it is",
+      "value": "This is my first paid game, and I feel kind of bad and awkward about taking people&#x27;s money, but at the same time, I need to get that bread and milk, so it is what it is,",
+      "outlets": [
+        "Eurogamer",
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "\"This is my first paid game, and I feel kind of bad and awkward about taking people&#x27;s money, but at the same time, I need to get that bread and milk, so it is what it is,\" he said.",
+      "urls": [
+        "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i secretly made a viral game",
+      "value": "I Secretly Made a Viral Game,",
+      "outlets": [
+        "PC Gamer",
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "In a 40-minute video titled \"I Secretly Made a Viral Game,\" Dani started by confirming that, after the internet spent months trying to piece the puzzle together, he is and always has been Megabonk developer Vedinad.",
+      "urls": [
+        "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "dani whose previous games include karlson muck and crab game said he gave himself one year and one rule he had to start from scratch without using",
+      "value": "Dani, whose previous games include Karlson, Muck, and Crab Game, said he gave himself one year and one rule: he had to start from scratch, without using",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Try making a viral game without your audience.\"\n\nDani, whose previous games include Karlson, Muck, and Crab Game, said he gave himself one year and one rule: he had to start from scratch, without using \"my existing fame or name as Dani or any connections that I have\".",
+      "urls": [
+        "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "found a way to transform my voice into someone else s voice",
+      "value": "found a way to transform my voice into someone else's voice",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "To talk in his devlogs without being recognised, he said he \"found a way to transform my voice into someone else's voice\".",
+      "urls": [
+        "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:20000:copies",
+      "value": "20,000 copies",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Megabonk sold 20,000 copies on day one, 1 million in two weeks, and 2 million within a month, and peaked at 117,000 concurrent players on Steam on 5th October last year.",
+      "urls": [
+        "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "dani also explained his years away from youtube saying",
+      "value": "Dani also explained his years away from YouTube, saying:",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I honestly just want people to play and enjoy my games.\"\n\nDani also explained his years away from YouTube, saying: \"I just never managed to finish a project.\" He added that he spent around two years on another big project, which \"might be revealed soon enough\".",
+      "urls": [
+        "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i ll be eating spaghetti with extra sauce tonight",
+      "value": "I'll be eating spaghetti with EXTRA sauce tonight.",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Arriving out of nowhere, it sold a million copies within two weeks of launch, with its mysterious solo developer vedinad saying \"I'll be eating spaghetti with EXTRA sauce tonight.\"\n\nBut Megabonk's developer is no longer mysterious, as vedinad has revealed himself to be none other than popular YouTuber DaniDev.",
+      "urls": [
+        "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "giving such a winningly accessible game the 3d treatment was always going to be tricky",
+      "value": "Giving such a winningly accessible game the 3D treatment was always going to be tricky,",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Giving such a winningly accessible game the 3D treatment was always going to be tricky,\" she wrote.",
+      "urls": [
+        "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i really appreciate the nomination support and votes but it doesn x27 t feel right in this category",
+      "value": "I really appreciate the nomination, support and votes, but it doesn&#x27;t feel right in this category,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"I really appreciate the nomination, support and votes, but it doesn&#x27;t feel right in this category,\" solo developer Vedinad said at the time.",
+      "urls": [
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "you should vote for another one of the amazing debut titles they are all amazing games",
+      "value": "You should vote for another one of the amazing debut titles, they are all amazing games!",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"You should vote for another one of the amazing debut titles, they are all amazing games!\"\n\nSeeing an indie game remove itself from The Game Awards spotlight was a head-scratcher, to say the least, and it immediately sent internet sleuths down a rabbit hole to try and figure out not only what Vedinad&#x27;s true identity was but if it was someone noteworthy, too.",
+      "urls": [
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:3740000:subscribers",
+      "value": "3.74 million subscribers",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Now, Dani, who boasts 3.74 million subscribers despite leaving the platform behind for the last few years, has come out to confirm that he made Megabonk in secret.",
+      "urls": [
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:5.49",
+      "value": "$5.49",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It&#x27;s currently on sale for $5.49 instead of its usual $9.99 price.",
+      "urls": [
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:9.99",
+      "value": "$9.99",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It&#x27;s currently on sale for $5.49 instead of its usual $9.99 price.",
+      "urls": [
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "as far as survivors likes go this is a pretty strong one",
+      "value": "As far as survivors-likes go, this is a pretty strong one.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "At the time, we said, \"As far as survivors-likes go, this is a pretty strong one.\"\n\nMichael Cripe is a freelance writer with IGN.",
+      "urls": [
+        "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      ]
+    }
+  ],
+  "factCount": 3,
+  "evidenceCount": 17,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "14 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}
