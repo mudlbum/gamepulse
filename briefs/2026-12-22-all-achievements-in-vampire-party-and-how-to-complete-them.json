@@ -1,0 +1,125 @@
+{
+  "generated": "2026-12-22T03:38:17.064Z",
+  "workingTitle": "All achievements in Vampire Party and how to complete them",
+  "heat": 28.2,
+  "outletCount": 3,
+  "outlets": [
+    "Destructoid",
+    "Rock Paper Shotgun",
+    "Nintendo Life"
+  ],
+  "newest": "2026-12-21T22:20:59.000Z",
+  "readableCount": 2,
+  "sourceCount": 3,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+        "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+        "date": "2026-12-19T22:55:00.000Z",
+        "host": "www.rockpapershotgun.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party",
+        "url": "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party",
+        "date": "2026-12-19T05:45:00.000Z",
+        "host": "www.nintendolife.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "All achievements in Vampire Party and how to complete them",
+        "url": "https://www.destructoid.com/all-achievements-in-vampire-party-and-how-to-complete-them/",
+        "date": "2026-12-21T22:20:59.000Z",
+        "host": "www.destructoid.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "wouldn t it be funny if we did",
+      "value": "wouldn't it be funny if we did ?",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did ?\" You know, like cart racing, or pretending a piece of DLC is the final update to their very popular game, or, uh, making a \"couch-like\" party game that is, for some reason, an indie version of Konami's slightly niche PS1 game Poy Poy.",
+      "urls": [
+        "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "accidents happen while up to 4 players throw rocks at each other",
+      "value": "accidents happen while up to 4 players throw rocks at each other.",
+      "outlets": [
+        "Rock Paper Shotgun"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "This is, against all odds, what Vampire Party is, a game where \"accidents happen while up to 4 players throw rocks at each other.\"\n\nI know that sounds really complicated, but thankfully poncle explain how it all works in the game's Steam page description: \"Grab a rock and throw it (at someone else).",
+      "urls": [
+        "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:1.99",
+      "value": "$1.99",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "If you do happen to have access to a PC, it's free on Steam until 20th December 2026 and will cost $1.99 after this date.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "release is based on one of the many prototypes the team has created over the years and it s now ready for launch as a",
+      "value": "release is based on one of the many prototypes the team has created over the years, and it's now ready for launch as a",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "In an official post, Poncle says this \"couch-like\" release is based on one of the many prototypes the team has created over the years, and it's now ready for launch as a \"nice little Christmas gift\" for fans.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we thought it d make a nice little christmas gift",
+      "value": "We Thought It'd Make A Nice Little Christmas Gift",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Random: \"We Thought It'd Make A Nice Little Christmas Gift\" - Vampire Survivors Dev Surprises Fans With \"Couch-Like\" Vampire Party\n\nRandom: Rayman For Smash?",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/random-we-thought-itd-make-a-nice-little-christmas-gift-vampire-survivors-dev-surprises-fans-with-couch-like-vampire-party"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 5,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

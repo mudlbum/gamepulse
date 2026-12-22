@@ -1,0 +1,188 @@
+{
+  "generated": "2026-12-22T03:38:18.530Z",
+  "workingTitle": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+  "heat": 23,
+  "outletCount": 3,
+  "outlets": [
+    "PC Gamer",
+    "Eurogamer",
+    "Rock Paper Shotgun"
+  ],
+  "newest": "2026-12-21T15:29:37.000Z",
+  "readableCount": 3,
+  "sourceCount": 3,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "PC Gamer",
+        "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+        "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+        "date": "2026-12-21T15:29:37.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+        "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+        "date": "2026-12-21T12:01:50.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
+        "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+        "date": "2026-12-20T12:00:00.000Z",
+        "host": "www.rockpapershotgun.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "quote",
+      "key": "i can make it very clear that they re two completely different things",
+      "value": "I can make it very clear that they're two completely different things,",
+      "outlets": [
+        "PC Gamer",
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "\"I can make it very clear that they're two completely different things,\" Abrak said in a chat with Variety—referring to IO's Bond games and Amazon Bond films (via Eurogamer).",
+      "urls": [
+        "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+        "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "when we took on this task it was very important for us that we could put some part of ourselves into it and the trust to create a new bond from the ground up who isn t even a 00 yet",
+      "value": "When we took on this task, it was very important for us that we could put some part of ourselves into it and the trust to create a new Bond from the ground up who isn't even a 00 yet,",
+      "outlets": [
+        "PC Gamer",
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "\"When we took on this task, it was very important for us that we could put some part of ourselves into it and the trust to create a new Bond from the ground up who isn't even a 00 yet,\" Abrak continued.",
+      "urls": [
+        "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+        "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:n:5000000:copies",
+      "value": "5 million copies",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "While a follow-up seemed inevitable after the original sold 5 million copies, Amazon equivocated somewhat over whether the Danish studio would be at the helm.",
+      "urls": [
+        "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "history shows that sequels kind of tend to really nail it",
+      "value": "history shows that sequels kind of tend to really nail it",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "IO revealed that it had been given the green light late last week, with Abrak saying that \"history shows that sequels kind of tend to really nail it\".",
+      "urls": [
+        "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "we are super proud of what we achieved with 007 first light",
+      "value": "We are super proud of what we achieved with 007 First Light,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"We are super proud of what we achieved with 007 First Light,\n\n\" Abrak said.",
+      "urls": [
+        "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "even so abrak expressed his enthusiasm at the pairing of pattinson and director villeneuve in the upcoming bond movies",
+      "value": "Even so, Abrak expressed his enthusiasm at the pairing of Pattinson and director Villeneuve in the upcoming Bond movies:",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Exploring that side of the story where he is becoming a 00 was very exciting, and doing an original story was very, very exciting.\"\n\nEven so, Abrak expressed his enthusiasm at the pairing of Pattinson and director Villeneuve in the upcoming Bond movies: \"I just want to say the director and Robert Pattinson on this movie: what a cast.",
+      "urls": [
+        "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "excellent fistfights and oodles of charm",
+      "value": "excellent fistfights and oodles of charm.",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "007 First Light released to critical praise, with Eurogamer's 007 First Light review describing it as a \"narrative tour-de-force\" with \"excellent fistfights and oodles of charm.\" The game passed 5m sales earlier this month across all platforms, so there's little doubt the foundation has been set for a proper series of 007 games to exist alongside the new movies.",
+      "urls": [
+        "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 9,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "NO PRIMARY SOURCE FOUND. Every claim here is second-hand reporting. Either locate the publisher/official source before writing, or attribute every claim explicitly to the outlet that made it (\"According to Eurogamer…\").",
+    "7 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

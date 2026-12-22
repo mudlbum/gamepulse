@@ -1,0 +1,341 @@
+{
+  "generated": "2026-12-22T03:38:18.458Z",
+  "workingTitle": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+  "heat": 24.6,
+  "outletCount": 2,
+  "outlets": [
+    "Nintendo Life",
+    "PlayStation Blog"
+  ],
+  "newest": "2026-12-22T01:30:00.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "PlayStation Blog",
+        "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+        "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+        "date": "2026-12-21T17:00:40.000Z",
+        "host": "blog.playstation.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Nintendo Life",
+        "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+        "url": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+        "date": "2026-12-22T01:30:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "One Of 2025's Best Games Could Be Coming To Switch 2",
+        "url": "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2",
+        "date": "2026-12-21T14:45:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Here's A Look At Hyrule Warriors: Age Of Calamity Box Art For Switch 2",
+        "url": "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+        "date": "2026-12-21T02:55:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
+        "url": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
+        "date": "2026-12-20T08:00:00.000Z",
+        "host": "www.nintendolife.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+        "url": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+        "date": "2026-12-19T14:00:00.000Z",
+        "host": "www.nintendolife.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [
+    {
+      "kind": "version",
+      "key": "v:build:5.0",
+      "value": "Patch 5.0.",
+      "outlets": [
+        "Nintendo Life",
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 2,
+      "context": "Original Story: Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
+        "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2026-12-21",
+      "value": "December 21, 2026",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "December 21, 2026December 21, 2026 Tagah Joins Avatar Legends: The Fighting Game on PS5 0 0 12 Like this Exclusive in-progress art shows how we brought him from film to fighter.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:4.99",
+      "value": "$4.99",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "The Winter and Baby Support Packs ($4.99 each) and Jharana Temple stage ($2.99) are available now too.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:2.99",
+      "value": "$2.99",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "The Winter and Baby Support Packs ($4.99 each) and Jharana Temple stage ($2.99) are available now too.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "a": {
+        "value": "$4.99",
+        "outlets": [
+          "PlayStation Blog"
+        ],
+        "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
+      },
+      "b": {
+        "value": "$2.99",
+        "outlets": [
+          "PlayStation Blog"
+        ],
+        "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/"
+      },
+      "sharedContext": "The Winter and Baby Support Packs ($4.99 each) and Jharana Temple stage ($2.99) are available now too.",
+      "instruction": "Sources disagree. Verify against the primary source, or state the discrepancy in the article. Do NOT silently pick one."
+    }
+  ],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "free to download and keep",
+      "value": "free to download and keep",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "He will be \"free to download and keep\" between the 21st - 27th December 2026, and comes with alternate colours and a new HUD.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:4.5",
+      "value": "Patch 4.5",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Once again, this new patch will follow the 'Patch 4.5' Update in November which included improved performance and fixes when docking and undocking.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "11 bit studios magnum opus",
+      "value": "11 Bit Studios' magnum opus",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "If you want to know more about the game, then check out Push Square's 8/10 review, where they called it \"11 Bit Studios' magnum opus\".",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:70",
+      "value": "Update 70",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Nintendo Expands Switch Online's SNES Library With Three More Titles\n\nDispatch Is Going Fully Uncensored On Switch 1 & 2 In An Upcoming Update\n\n70+ Of The Best Discounted Switch 1 & 2 Games In Nintendo's 'Holiday Deals' Sale (Europe)\n\nReview: Professor Layton And The New World Of Steam (Switch 2) - A Solid Return For The Detective Duo, Despite Level-5",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/one-of-2025s-best-games-could-be-coming-to-switch-2",
+        "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2",
+        "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:35",
+      "value": "$35",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Tangentially related, I scored a physical copy of Hyrule Warriors: Age of Imprisonment for $35 USD earlier.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:30",
+      "value": "$30",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Edit: The Switch 1 editions of both Metroid Prime 4: Beyond and Pokemon Legends: Z-A are also down to $30 USD.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:5",
+      "value": "$5,",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Even if they sold this GKC for like $5, I wouldnt double dip...",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/heres-a-look-at-hyrule-warriors-age-of-calamity-box-art-for-switch-2"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:520",
+      "value": "$519.99",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It comes with the following items and is priced at $519.99 USD (or your regional equivalent), with pre-orders now live in select locations.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "bloodline symbols on the back of the console",
+      "value": "bloodline symbols on the back of the console",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "In a description on Nintendo's website, it's mentioned how this unique design will feature decorative elements from the game, such as \"bloodline symbols on the back of the console\".",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "bloody moon design on its back",
+      "value": "bloody moon design on its back",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The dock features a dark red wheel pattern and a \"bloody moon design on its back\".",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:550",
+      "value": "$550",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It would be awesome if they switched back to faceplates for the Switch 2 or a Switch 2 Lite so we don't have to shell out $550 for every new console variant.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:1000",
+      "value": "$1,000.",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I think we will really see this next Gen when PS6 and Helix are over $1,000.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "teenage edgelord me would ve bought two",
+      "value": "Teenage edgelord me would've bought two.",
+      "outlets": [
+        "Nintendo Life"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "@LikelySatan \"Teenage edgelord me would've bought two.\" Exactly.",
+      "urls": [
+        "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2"
+      ]
+    }
+  ],
+  "factCount": 4,
+  "evidenceCount": 17,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "1 numeric conflict(s) detected. Each must be resolved against the primary source or explicitly reported as a discrepancy. Never average them, never pick silently.",
+    "13 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

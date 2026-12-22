@@ -1,10 +1,40 @@
 {
-  "decided": "2026-12-21T01:41:56.047Z",
+  "decided": "2026-12-22T03:38:18.712Z",
   "publish": true,
-  "reason": "selected on score 28.7",
-  "brief": "2026-12-21-megabonk-developer-vedinad-was-youtuber-dani-all-along-and-h.json",
-  "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+  "reason": "selected on score 36.4",
+  "brief": "2026-12-22-avatar-legends-the-fighting-game-gets-switch-2-crossplay-and.json",
+  "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
   "considered": [
+    {
+      "file": "2026-12-22-save-50-off-hyrule-warriors-age-of-imprisonment-exclusively-.json",
+      "title": "Save 50% Off Hyrule Warriors: Age of Imprisonment Exclusively for Nintendo Switch 2",
+      "pass": false,
+      "reason": "only 3 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-22-lance-henriksen-the-actor-famed-for-bishop-in-aliens-and-who.json",
+      "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+      "pass": false,
+      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-22-io-interactive-confirms-that-its-first-light-sequel-wont-be-.json",
+      "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+      "pass": false,
+      "reason": "only 9 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-22-avatar-legends-the-fighting-game-gets-switch-2-crossplay-and.json",
+      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+      "pass": true,
+      "reason": "4/17 claims corroborated · 2 outlets · primary source · 2h old"
+    },
+    {
+      "file": "2026-12-22-all-achievements-in-vampire-party-and-how-to-complete-them.json",
+      "title": "All achievements in Vampire Party and how to complete them",
+      "pass": false,
+      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
     {
       "file": "2026-12-21-the-vampire-survivors-go-3d-in-free-surprise-party-game-on-s.json",
       "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
@@ -22,36 +52,6 @@
       "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
       "pass": false,
       "reason": "only 6 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-21-megabonk-developer-vedinad-was-youtuber-dani-all-along-and-h.json",
-      "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-      "pass": true,
-      "reason": "3/17 claims corroborated · 3 outlets · secondary only · 10h old"
-    },
-    {
-      "file": "2026-12-21-bioshock-creator-loves-how-gta-6-actually-feels-next-gen-if-.json",
-      "title": "BioShock creator loves how GTA 6 actually feels next-gen: ‘If you don’t take risks, then the consumer doesn’t care’",
-      "pass": false,
-      "reason": "only 1/4 source bodies were readable — nothing to fact-check against"
-    },
-    {
-      "file": "2026-12-18-the-state-of-nintendo-switch-2-and-1-i-guess-in-2026.json",
-      "title": "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
-      "pass": false,
-      "reason": "0 of 15 claims corroborated, need 2 — no two outlets agree on anything specific"
-    },
-    {
-      "file": "2026-12-18-sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressivel.json",
-      "title": "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
-      "pass": false,
-      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-18-how-to-unlock-the-dslr-camera-in-gta-6.json",
-      "title": "How To Unlock The DSLR Camera In GTA 6",
-      "pass": false,
-      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
     }
   ]
 }

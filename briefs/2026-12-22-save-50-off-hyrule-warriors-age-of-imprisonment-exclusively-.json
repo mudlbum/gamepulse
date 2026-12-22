@@ -1,0 +1,111 @@
+{
+  "generated": "2026-12-22T03:38:17.681Z",
+  "workingTitle": "Save 50% Off Hyrule Warriors: Age of Imprisonment Exclusively for Nintendo Switch 2",
+  "heat": 26.6,
+  "outletCount": 3,
+  "outlets": [
+    "IGN",
+    "Nintendo",
+    "Nintendo Life"
+  ],
+  "newest": "2026-12-21T19:05:00.000Z",
+  "readableCount": 4,
+  "sourceCount": 4,
+  "games": [
+    "Nintendo Switch 2"
+  ],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Nintendo",
+        "title": "Getting started with your Nintendo Switch 2 or Nintendo Switch",
+        "url": "https://www.nintendo.com/en-gb/News/2026/December/Getting-started-with-your-Nintendo-Switch-2-or-Nintendo-Switch-3271969.html?utm_source=rss_reader&utm_medium=rss&utm_campaign=rss_news",
+        "date": "2026-12-21T10:00:00.000Z",
+        "host": "www.nintendo.com"
+      },
+      {
+        "outlet": "Nintendo",
+        "title": "Check out these free demos and free-to-play games on Nintendo Switch 2 and Nintendo Switch!",
+        "url": "https://www.nintendo.com/en-gb/News/2026/December/Check-out-these-free-demos-and-free-to-play-games-on-Nintendo-Switch-2-and-Nintendo-Switch--3267451.html?utm_source=rss_reader&utm_medium=rss&utm_campaign=rss_news",
+        "date": "2026-12-20T23:00:00.000Z",
+        "host": "www.nintendo.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "Save 50% Off Hyrule Warriors: Age of Imprisonment Exclusively for Nintendo Switch 2",
+        "url": "https://www.ign.com/articles/hyrule-warriors-age-of-imprisonment-switch-2-game-december-2026",
+        "date": "2026-12-21T19:05:00.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Nintendo Life",
+        "title": "Guide: Best Nintendo Switch 1 & 2 Party Games",
+        "url": "https://www.nintendolife.com/guides/best-nintendo-switch-1-and-2-party-games",
+        "date": "2026-12-19T12:00:00.000Z",
+        "host": "www.nintendolife.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:cur:70",
+      "value": "$69.99",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It&#x27;s normally $69.99 and the best price I&#x27;d seen during Black Friday was $49.99.",
+      "urls": [
+        "https://www.ign.com/articles/hyrule-warriors-age-of-imprisonment-switch-2-game-december-2026"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:50",
+      "value": "$49.99.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It&#x27;s normally $69.99 and the best price I&#x27;d seen during Black Friday was $49.99.",
+      "urls": [
+        "https://www.ign.com/articles/hyrule-warriors-age-of-imprisonment-switch-2-game-december-2026"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:35",
+      "value": "$34.99.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Target currently has it for just $34.99.",
+      "urls": [
+        "https://www.ign.com/articles/hyrule-warriors-age-of-imprisonment-switch-2-game-december-2026"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 3,
+  "ourData": [
+    {
+      "game": "Nintendo Switch 2",
+      "note": "Not currently in our tracked Steam top 60."
+    }
+  ],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
