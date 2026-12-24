@@ -1,0 +1,217 @@
+{
+  "generated": "2026-12-24T02:58:54.355Z",
+  "workingTitle": "KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one",
+  "heat": 36.1,
+  "outletCount": 4,
+  "outlets": [
+    "Destructoid",
+    "Pure Xbox",
+    "Eurogamer",
+    "Xbox Wire"
+  ],
+  "newest": "2026-12-23T19:22:23.000Z",
+  "readableCount": 4,
+  "sourceCount": 5,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "Xbox Wire",
+        "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+        "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+        "date": "2026-12-21T14:00:00.000Z",
+        "host": "news.xbox.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "Pure Xbox",
+        "title": "KOTOR Remake Boss Not 'Thrilled' About Xbox Game Pass Leak, Shuts Down 'Day One' Rumours",
+        "url": "https://www.purexbox.com/news/2026/12/kotor-remake-boss-not-thrilled-about-xbox-game-pass-leak-shuts-down-day-one-rumours",
+        "date": "2026-12-23T12:30:00.000Z",
+        "host": "www.purexbox.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+        "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+        "date": "2026-12-23T09:37:00.000Z",
+        "host": "www.eurogamer.net"
+      },
+      {
+        "outlet": "Pure Xbox",
+        "title": "Poll: What Were The Best Xbox Game Pass Additions In 2026?",
+        "url": "https://www.purexbox.com/features/poll-what-were-the-best-xbox-game-pass-additions-in-2026",
+        "date": "2026-12-22T17:15:00.000Z",
+        "host": "www.purexbox.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one",
+        "url": "https://www.destructoid.com/kotor-remake-is-not-coming-to-game-pass-day-one/",
+        "date": "2026-12-23T19:22:23.000Z",
+        "host": "www.destructoid.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2027-01-21",
+      "value": "January 21, 2027",
+      "outlets": [
+        "Xbox Wire"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "Get some racing practice in for Forza Horizon 6: Racers Paradise, the all-new expansion coming to Forza Horizon 6 on January 21, 2027.",
+      "urls": [
+        "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i m not going to say i m entirely thrilled with somehow game pass ending up on the end of one of the trailers",
+      "value": "I’m not going to say I’m entirely thrilled with somehow Game Pass ending up on the end of one of the trailers.",
+      "outlets": [
+        "Pure Xbox",
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 2,
+      "context": "\"I’m not going to say I’m entirely thrilled with somehow Game Pass ending up on the end of one of the trailers.\"\n\n\"No idea how that happened.",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/kotor-remake-boss-not-thrilled-about-xbox-game-pass-leak-shuts-down-day-one-rumours",
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "a couple of weeks ago saber s cco tim willits was the first to confirm that the xbox game pass inclusion was a mistake stating at the time that",
+      "value": "A couple of weeks ago, Saber's CCO Tim Willits was the first to confirm that the Xbox Game Pass inclusion was a mistake, stating at the time that",
+      "outlets": [
+        "Pure Xbox"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It’s certainly not going to be a Game Pass title on day one.\"\n\nA couple of weeks ago, Saber's CCO Tim Willits was the first to confirm that the Xbox Game Pass inclusion was a mistake, stating at the time that \"we have not signed any Xbox Game Pass Day One deals yet\".",
+      "urls": [
+        "https://www.purexbox.com/news/2026/12/kotor-remake-boss-not-thrilled-about-xbox-game-pass-leak-shuts-down-day-one-rumours"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "this is the clearest response yet and it comes after saber interactive cco tim willits told the press following the game awards announcement that the company had",
+      "value": "This is the clearest response yet, and it comes after Saber Interactive CCO Tim Willits told the press following The Game Awards announcement that the company had",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "It's certainly not going to be a Game Pass title on day one.\"\n\nThis is the clearest response yet, and it comes after Saber Interactive CCO Tim Willits told the press following The Game Awards announcement that the company had \"not signed any Xbox Game Pass day one deals yet\", which left a window of hope that such a deal could arrive in the future.",
+      "urls": [
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "if i were on the side of somebody who was controlling the license i would have been very concerned because the project was not moving along well at all",
+      "value": "If I were on the side of somebody who was controlling the license, I would have been very concerned, because the project was not moving along well at all,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"If I were on the side of somebody who was controlling the license, I would have been very concerned, because the project was not moving along well at all,\" Karch said.",
+      "urls": [
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "for aspyr s leadership the kotor remake he said",
+      "value": "for Aspyr's leadership, the KOTOR Remake, he said,",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "And while he said he had \"nothing but love\" for Aspyr's leadership, the KOTOR Remake, he said, \"was too big for their internal capabilities\".",
+      "urls": [
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "they were hitting a wall",
+      "value": "They were hitting a wall.",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"They were hitting a wall.\"\n\nMad Head is a small Serbian studio whose biggest game was 2023's sci-fi shooter Scars Above, so it may not have been an obvious candidate to continue that work, but its location meant development costs were kept down.",
+      "urls": [
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:7000000",
+      "value": "$7m",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"It was $7m (&pound;5.4m) for the whole game , whole budget.",
+      "urls": [
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "so you really have to look beyond that and say what were they capable of doing with that small budget",
+      "value": "So you really have to look beyond that and say, 'What were they capable of doing with that small budget?'",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"So you really have to look beyond that and say, 'What were they capable of doing with that small budget?'\"\n\nMad Head is also close to some of Saber's other development resources, including Russian developers displaced following Russia's invasion of Ukraine.",
+      "urls": [
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "by far the most expensive game saber s ever made",
+      "value": "by far the most expensive game Saber's ever made",
+      "outlets": [
+        "Eurogamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "On the game's budget, Karch said it's certainly a lot higher than Scars Above's, calling it \"by far the most expensive game Saber's ever made\", though he wouldn't share an actual figure.",
+      "urls": [
+        "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one"
+      ]
+    }
+  ],
+  "factCount": 2,
+  "evidenceCount": 10,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": true,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "8 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}

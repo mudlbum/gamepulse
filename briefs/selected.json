@@ -1,10 +1,40 @@
 {
-  "decided": "2026-12-22T03:38:18.712Z",
+  "decided": "2026-12-24T02:58:54.442Z",
   "publish": true,
-  "reason": "selected on score 36.4",
-  "brief": "2026-12-22-avatar-legends-the-fighting-game-gets-switch-2-crossplay-and.json",
-  "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
+  "reason": "selected on score 36.5",
+  "brief": "2026-12-24-kotor-remake-publisher-contradicts-leaked-trailer-says-game-.json",
+  "title": "KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one",
   "considered": [
+    {
+      "file": "2026-12-24-no-you-probably-wont-get-to-play-as-chris-redfield-in-reside.json",
+      "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+      "pass": false,
+      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-24-kotor-remake-publisher-contradicts-leaked-trailer-says-game-.json",
+      "title": "KOTOR Remake publisher contradicts leaked trailer, says game won’t come to Game Pass day one",
+      "pass": true,
+      "reason": "2/10 claims corroborated · 4 outlets · primary source · 8h old"
+    },
+    {
+      "file": "2026-12-24-hollow-knight-silksongs-second-free-expansion-steelslayer-is.json",
+      "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+      "pass": false,
+      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
+    {
+      "file": "2026-12-24-gta-6s-most-unlikely-rival-didnt-even-exist-when-it-challeng.json",
+      "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+      "pass": false,
+      "reason": "0 of 17 claims corroborated, need 2 — no two outlets agree on anything specific"
+    },
+    {
+      "file": "2026-12-24-gta-6s-lucia-actress-stars-in-new-travis-scott-music-video.json",
+      "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+      "pass": false,
+      "reason": "only 0 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
+    },
     {
       "file": "2026-12-22-save-50-off-hyrule-warriors-age-of-imprisonment-exclusively-.json",
       "title": "Save 50% Off Hyrule Warriors: Age of Imprisonment Exclusively for Nintendo Switch 2",
@@ -22,36 +52,6 @@
       "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
       "pass": false,
       "reason": "only 9 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-22-avatar-legends-the-fighting-game-gets-switch-2-crossplay-and.json",
-      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
-      "pass": true,
-      "reason": "4/17 claims corroborated · 2 outlets · primary source · 2h old"
-    },
-    {
-      "file": "2026-12-22-all-achievements-in-vampire-party-and-how-to-complete-them.json",
-      "title": "All achievements in Vampire Party and how to complete them",
-      "pass": false,
-      "reason": "only 5 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-21-the-vampire-survivors-go-3d-in-free-surprise-party-game-on-s.json",
-      "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
-      "pass": false,
-      "reason": "only 7 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-21-the-hitman-influences-helped-but-007-first-light-was-a-spy-s.json",
-      "title": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
-      "pass": false,
-      "reason": "only 3 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
-    },
-    {
-      "file": "2026-12-21-the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announ.json",
-      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
-      "pass": false,
-      "reason": "only 6 specific claims in the whole cluster, need 10 — this is a roundup or an opinion piece, not a story with facts in it"
     }
   ]
 }

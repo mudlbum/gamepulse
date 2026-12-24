@@ -1,0 +1,70 @@
+{
+  "generated": "2026-12-24T02:58:53.818Z",
+  "workingTitle": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+  "heat": 51,
+  "outletCount": 5,
+  "outlets": [
+    "Push Square",
+    "Kotaku",
+    "Polygon",
+    "IGN",
+    "Destructoid"
+  ],
+  "newest": "2026-12-24T00:30:00.000Z",
+  "readableCount": 4,
+  "sourceCount": 5,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Push Square",
+        "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+        "url": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
+        "date": "2026-12-24T00:30:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+        "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+        "date": "2026-12-23T21:50:23.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Polygon",
+        "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+        "url": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+        "date": "2026-12-23T20:47:27.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
+        "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+        "date": "2026-12-23T20:40:43.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "GTA 6 Lucia actress Manni L. Perez stars in Travis Scott video for one of the game’s most iconic songs",
+        "url": "https://www.destructoid.com/gta-6-lucia-manni-travis-scott-video-iconic-song/",
+        "date": "2026-12-23T20:35:47.000Z",
+        "host": "www.destructoid.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [],
+  "factCount": 0,
+  "evidenceCount": 0,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

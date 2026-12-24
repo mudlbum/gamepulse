@@ -1,0 +1,183 @@
+{
+  "generated": "2026-12-24T02:58:54.064Z",
+  "workingTitle": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+  "heat": 46.6,
+  "outletCount": 5,
+  "outlets": [
+    "IGN",
+    "Destructoid",
+    "Push Square",
+    "PlayStation Blog",
+    "Rock Paper Shotgun"
+  ],
+  "newest": "2026-12-23T20:45:25.000Z",
+  "readableCount": 5,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [
+      {
+        "outlet": "PlayStation Blog",
+        "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+        "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+        "date": "2026-12-23T00:00:00.000Z",
+        "host": "blog.playstation.com"
+      }
+    ],
+    "secondary": [
+      {
+        "outlet": "IGN",
+        "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+        "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
+        "date": "2026-12-23T20:45:25.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Resident Evil Requiem's Grace Becomes the Fourth Member of Babymetal in PS5 DLC",
+        "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
+        "date": "2026-12-23T15:00:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Pragmata's Diana Becomes a Cup Noodle in PS5's Best Free DLC of 2026",
+        "url": "https://www.pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026",
+        "date": "2026-12-22T12:30:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Rock Paper Shotgun",
+        "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
+        "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
+        "date": "2026-12-22T12:00:20.000Z",
+        "host": "www.rockpapershotgun.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "Resident Evil Requiem producer’s explanation why the DLC stars someone other than Ada or Jill makes sense, but it still stinks",
+        "url": "https://www.destructoid.com/re-requiem-dlc-canine-makes-sense-still-stinks/",
+        "date": "2026-12-23T15:28:53.000Z",
+        "host": "www.destructoid.com"
+      }
+    ]
+  },
+  "facts": [
+    {
+      "kind": "date",
+      "key": "d:2027-03-19",
+      "value": "March 19, 2027",
+      "outlets": [
+        "IGN",
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 2,
+      "context": "We hope players will look forward to experiencing Canine’s own unique take on survival horror, which offers something a little different from the main game.\"\n\nEchoes of Spencer releases on March 19, 2027, along with the Resident Evil Requiem Anniversary Edition.",
+      "urls": [
+        "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
+        "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+      ]
+    },
+    {
+      "kind": "date",
+      "key": "d:2026-12-22",
+      "value": "December 22, 2026",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "December 22, 2026December 22, 2026 Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today 2 0 58 Like this Masato Kumazawa shares why Canine takes the lead.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:n:8000000:units",
+      "value": "8 million units",
+      "outlets": [
+        "PlayStation Blog"
+      ],
+      "hasPrimary": true,
+      "corroboration": 1,
+      "context": "With Resident Evil Requiem surpassing 8 million units sold worldwide, the Anniversary Edition celebrates the series’ 30th anniversary.",
+      "urls": [
+        "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:cur:30",
+      "value": "$29.99",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "At $29.99/£24.99, the Anniversary Kit looks a bit pricey to me – you can get Echoes of Spencer on its own for just $9.99/£7.99.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:9.99",
+      "value": "$9.99",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "At $29.99/£24.99, the Anniversary Kit looks a bit pricey to me – you can get Echoes of Spencer on its own for just $9.99/£7.99.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:70",
+      "value": "$69.99",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "However, those of you who don’t own Resident Evil Requiem yet can buy the Anniversary Edition for $69.99/£59.99, which includes the main game, all of the abovementioned, and the Deluxe Kit.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc"
+      ]
+    },
+    {
+      "kind": "figure",
+      "key": "f:cur:10",
+      "value": "$10",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "You can get just the expansion for $10/£8.",
+      "urls": [
+        "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc"
+      ]
+    }
+  ],
+  "factCount": 3,
+  "evidenceCount": 7,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "1 primary source(s) located. Prefer their wording and figures over any secondary outlet.",
+    "4 claim(s) appear in only one outlet with no primary backing. Do not state these as fact. Either attribute them or leave them out.",
+    "Any claim not in the facts list below is not verified by this brief and must not be asserted.",
+    "Add every URL actually used to the article frontmatter sources[] array."
+  ]
+}
