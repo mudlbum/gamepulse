@@ -1,0 +1,162 @@
+{
+  "generated": "2026-12-25T02:51:43.158Z",
+  "workingTitle": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+  "heat": 30.8,
+  "outletCount": 3,
+  "outlets": [
+    "PC Gamer",
+    "Destructoid",
+    "IGN"
+  ],
+  "newest": "2026-12-24T22:17:16.000Z",
+  "readableCount": 3,
+  "sourceCount": 5,
+  "games": [
+    "Path of Exile 2"
+  ],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "PC Gamer",
+        "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+        "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+        "date": "2026-12-24T22:17:16.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "PC Gamer",
+        "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+        "date": "2026-12-24T18:03:33.000Z",
+        "host": "www.pcgamer.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs",
+        "url": "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs",
+        "date": "2026-12-23T16:55:05.000Z",
+        "host": "www.ign.com"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "Destructoid",
+        "title": "How to get your Path of Exile 2 pre-registration rewards",
+        "url": "https://www.destructoid.com/how-to-get-your-path-of-exile-2-pre-registration-rewards/",
+        "date": "2026-12-24T20:50:08.000Z",
+        "host": "www.destructoid.com"
+      },
+      {
+        "outlet": "Destructoid",
+        "title": "All major changes in Path of Exile 2 1.0.1 patch",
+        "url": "https://www.destructoid.com/path-of-exile-2-1-0-1-patch-notes/",
+        "date": "2026-12-24T06:46:58.000Z",
+        "host": "www.destructoid.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "whoever is in control of this castle will gain the ability to launch this weapon",
+      "value": "whoever is in control of this castle will gain the ability to launch this weapon.",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "The text of the announcement says that they are attempting to develop a new type of weapon under one of their castles, but also says that \"whoever is in control of this castle will gain the ability to launch this weapon.\" So I suppose if some enterprising Ezomytes or Marraketh can take it before then, they'll be able to unleash the weapon instead.",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com uk",
+      "value": "https:\\/\\/www.pcgamer.com\\/uk\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's UK edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/uk\\/\"},{\"locale\":\"AU\",\"translatedText\":\"Looks like you're in Australia!",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "https www pcgamer com au",
+      "value": "https:\\/\\/www.pcgamer.com\\/au\\/",
+      "outlets": [
+        "PC Gamer"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Visit PC Gamer's Australian edition for content related to your region.\",\"homepageLink\":\"https:\\/\\/www.pcgamer.com\\/au\\/\"}]\"> Close Please login or signup to comment",
+      "urls": [
+        "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+        "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/"
+      ]
+    },
+    {
+      "kind": "version",
+      "key": "v:build:1.0.1",
+      "value": "patch 1.0.1",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "Grinding Gear Games immediately pulled the early patch notes, but they were backed up on PoE2DB, and if this is the final version of patch 1.0.1, it&#x27;ll be a massive update.",
+      "urls": [
+        "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "temporarily disabled the spirit of the primate from randomly spawning until an issue with the primates it summons never vanishing can be addressed",
+      "value": "temporarily disabled the Spirit of the Primate from randomly spawning, until an issue with the primates it summons never vanishing can be addressed.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "According to the notes backed up on PoE2DB, the patch \"temporarily disabled the Spirit of the Primate from randomly spawning, until an issue with the primates it summons never vanishing can be addressed.\" So, the behavior hasn&#x27;t been fixed, but while the devs figure out how to stop invincible apes from chasing you across the entire map, at least that particular Wisp has been disabled.",
+      "urls": [
+        "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 5,
+  "ourData": [
+    {
+      "game": "Path of Exile 2",
+      "concurrent": 280939,
+      "rank": 3,
+      "change24h": -17.3,
+      "note": "From our own leaderboard — original data, safe to cite as ours."
+    }
+  ],
+  "relatedPatchNotes": [
+    {
+      "game": "Path of Exile 2",
+      "title": "Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463760818"
+    },
+    {
+      "game": "Path of Exile",
+      "title": "Improvements to Core Item Drops",
+      "url": "https://www.pathofexile.com/forum/view-thread/4016748"
+    }
+  ],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

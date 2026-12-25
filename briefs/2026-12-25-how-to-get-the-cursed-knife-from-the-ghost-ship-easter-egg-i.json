@@ -1,0 +1,133 @@
+{
+  "generated": "2026-12-25T02:51:41.607Z",
+  "workingTitle": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
+  "heat": 37.7,
+  "outletCount": 4,
+  "outlets": [
+    "Polygon",
+    "GameSpot",
+    "IGN",
+    "Eurogamer"
+  ],
+  "newest": "2026-12-24T21:43:46.000Z",
+  "readableCount": 3,
+  "sourceCount": 4,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Polygon",
+        "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
+        "url": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
+        "date": "2026-12-24T21:43:46.000Z",
+        "host": "www.polygon.com"
+      },
+      {
+        "outlet": "IGN",
+        "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+        "url": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
+        "date": "2026-12-23T11:30:45.000Z",
+        "host": "www.ign.com"
+      },
+      {
+        "outlet": "Eurogamer",
+        "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+        "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+        "date": "2026-12-22T09:55:40.000Z",
+        "host": "www.eurogamer.net"
+      }
+    ],
+    "unreadable": [
+      {
+        "outlet": "GameSpot",
+        "title": "14 Features GTA 6 Needs In 2027",
+        "url": "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/",
+        "date": "2026-12-23T16:00:00.000Z",
+        "host": "www.gamespot.com"
+      }
+    ]
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "quote",
+      "key": "another thing i ain x27 t realized was how much these fans like were feeling like lucia was their girl",
+      "value": "Another thing I ain&#x27;t realized was how much these fans like were feeling like Lucia was their girl,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"Another thing I ain&#x27;t realized was how much these fans like were feeling like Lucia was their girl,\" Forbs said in an interview with Young Deuces of WatchMojo, as spotted by GamesRadar+.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "my life started slowly changing",
+      "value": "My life started slowly changing,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"My life started slowly changing,\" Forbs explained.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i started getting random hate messages",
+      "value": "I started getting random hate messages.",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"I started getting random hate messages.\"\n\nInterviewer Young Deuces joked that fans were sending messages like, \"How dare you talk to my girl like that?\" But Forbs said it went much further than this.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "and asking how he dares talk to",
+      "value": "and asking how he dares talk to",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "He added that fans were \"cussing out\" and asking how he dares talk to \"their girl\" like that.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "i was excited to be able to announce that i was peggy so i posted a little video on instagram like i do",
+      "value": "I was excited to be able to announce that I was Peggy, so I posted a little video on Instagram like I do,",
+      "outlets": [
+        "IGN"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "\"I was excited to be able to announce that I was Peggy, so I posted a little video on Instagram like I do,\" she said.",
+      "urls": [
+        "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 5,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}

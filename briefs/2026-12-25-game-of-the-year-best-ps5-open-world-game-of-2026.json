@@ -1,0 +1,103 @@
+{
+  "generated": "2026-12-25T02:51:42.579Z",
+  "workingTitle": "Game of the Year: Best PS5 Open World Game of 2026",
+  "heat": 30.9,
+  "outletCount": 3,
+  "outlets": [
+    "Push Square",
+    "Kotaku",
+    "Eurogamer"
+  ],
+  "newest": "2026-12-24T20:00:00.000Z",
+  "readableCount": 6,
+  "sourceCount": 6,
+  "games": [],
+  "sources": {
+    "primary": [],
+    "secondary": [
+      {
+        "outlet": "Push Square",
+        "title": "Game of the Year: Best PS5 Open World Game of 2026",
+        "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
+        "date": "2026-12-24T20:00:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Game of the Year: Liam's Top 5 PS5 Games of 2026",
+        "url": "https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026",
+        "date": "2026-12-24T11:00:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Kotaku",
+        "title": "World Of Warcraft Just Had An Amazing Year And A Terrible One",
+        "url": "https://kotaku.com/the-state-of-world-of-warcraft-in-2026-2001012353",
+        "date": "2026-12-23T20:00:09.000Z",
+        "host": "kotaku.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Game of the Year: Best PS5 Indie Game of 2026",
+        "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-indie-game-of-2026",
+        "date": "2026-12-23T20:00:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Game of the Year: John's Top 5 PS5 Games of 2026",
+        "url": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
+        "date": "2026-12-23T11:00:00.000Z",
+        "host": "www.pushsquare.com"
+      },
+      {
+        "outlet": "Push Square",
+        "title": "Game of the Year: Best PS5 Remake or Remaster of 2026",
+        "url": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026",
+        "date": "2026-12-22T20:00:00.000Z",
+        "host": "www.pushsquare.com"
+      }
+    ],
+    "unreadable": []
+  },
+  "facts": [],
+  "conflicts": [],
+  "singleSourced": [
+    {
+      "kind": "figure",
+      "key": "f:cur:10000000",
+      "value": "$10 m",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I bought them Lost Soul Aside this year (which I know isn’t as good but $10 made it a stocking stuffer) and every time I see PBZ on 1 of these lists I think it’s the game I bought them.",
+      "urls": [
+        "https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026"
+      ]
+    },
+    {
+      "kind": "quote",
+      "key": "it better be trails in the sky 2nd chapter",
+      "value": "It better be Trails in the Sky 2nd Chapter.",
+      "outlets": [
+        "Push Square"
+      ],
+      "hasPrimary": false,
+      "corroboration": 1,
+      "context": "I came into this article thinking \"It better be Trails in the Sky 2nd Chapter.\" Thank goodness!",
+      "urls": [
+        "https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026"
+      ]
+    }
+  ],
+  "factCount": 0,
+  "evidenceCount": 2,
+  "ourData": [],
+  "relatedPatchNotes": [],
+  "usable": false,
+  "guidance": [
+    "UNUSABLE — sources were readable but no verifiable figures, dates or quotes could be extracted. This is usually an opinion piece or a roundup with no hard claims. Do not write from this brief."
+  ]
+}
